@@ -90,6 +90,23 @@ Most YouTube Music clients either copy the official app, ads and auto-generated 
 - Scrobbling to Last.fm and ListenBrainz, offline plays are sent later.
 - YouTube and YouTube Music links open straight in the app.
 
+### Friends
+- An optional Akış Sound account, only for friends and playlist backup: sign in with Google or just a username.
+- See what friends are playing right now and react with one tap.
+- Send songs, albums and playlists with a note; replies land in your inbox.
+- Profiles show how much your taste matches and the artists you share.
+- Your own playlists are backed up to your account.
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="33%"><img alt="Friends" src="./.github/screenshots/social-3-friends.png"></td>
+      <td width="33%"><img alt="Profile" src="./.github/screenshots/social-5-profile.png"></td>
+      <td width="33%"><img alt="Inbox" src="./.github/screenshots/social-6-inbox.png"></td>
+    </tr>
+  </table>
+</div>
+
 ### Themes
 - Eight color themes: Default, Ocean, Forest, Amethyst, Rose, Amber, Nord and Paper.
 - Default follows the system or stays dark or light, with an optional pure black mode.
@@ -143,7 +160,13 @@ No. With Premium, audio quality goes up to 256 kbps.
 You can save songs for offline listening inside the app. They are not exported as files.
 
 **Where is my data?**
-On your phone. Stats, history, local playlists and settings never leave the device. Signing in talks only to Google's own sign-in page.
+On your phone. Stats, history and settings never leave the device. If you create an Akış Sound account, your friends, what you share and your backed-up playlists are kept on our server; see the [privacy policy](https://akis.uzayliakafasi.com/privacy). Deleting the account removes all of it.
+
+**Which Android versions work?**
+Android 7 and newer. On older or low-memory phones a light mode turns down effects so the app stays smooth.
+
+**I had the app before 0.4.0. What changes?**
+The app got a new package name, so 0.4.0 installs as a new app next to the old one. Open it once: your history, likes, bookmarks, settings and sign-in come over by themselves. Then remove the old app from the card on the home screen.
 
 **How do updates work?**
 The app looks at the latest release on this page, downloads the APK and hands it to Android's installer. You confirm the install. You can turn the automatic check off.

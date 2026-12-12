@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.4.0] - 2026-12-12
+### Added
+- Friends: an optional Akış Sound account (Google or username with a recovery phrase) for friends and playlist backup.
+- See what friends are playing live, react with one tap, and find friends by username, QR code or link.
+- Send songs, albums and playlists to friends with a note; an inbox with reactions.
+- Profiles with a taste match and shared artists; a friends shelf on Home.
+- Light mode for older and low-memory phones (Settings › Appearance), on by itself when needed.
+
+### Changed
+- New package name: 0.4.0 installs as a new app and brings your data over from the old one on first launch.
+- Works on Android 7 and newer (was Android 8).
+- Lyrics translation translates lines that run on as one sentence, so the meaning holds.
+- Radio and shuffle keep the playing song going instead of restarting it.
+
+### Fixed
+- Playlists of other people no longer offer delete, edit or remove-from-list.
+- Settings are respected when headphones or Bluetooth start playback.
+- Pause works while a song is loading; "stop at end of song" no longer lingers.
+- Likes made offline are no longer lost on the next sync.
+- Shuffle reshuffles even when the new list has the same length.
+
 ## [0.3.1] - 2026-12-11
 ### Fixed
 - A playlist made in the app shows up in the library right away, without waiting for YouTube.
