@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.5.0] - 2026-12-12
+### Added
+- Stories: share last month's recap with friends for 24 hours; rings at the top of the Friends page.
+- Share status: a story card with the cover and the lyric lines you pick, straight to an Instagram story, WhatsApp or the gallery.
+- Floating bubble over other apps: swipe for next or previous, tap for a small player. Size, shape, animation and opacity in Settings (off by default).
+- Volume button and slider in the player, an optional volume indicator, and an animated waveform; each can be turned off in Settings.
+- Share playlists by link or code; add one with "Add playlist by code" in Library. Your own playlists can be sent to a friend with their songs.
+- The recovery phrase can be shown again or replaced with a new one (Profile › Edit).
+- Remove other people's playlists and albums from your library, unfollow artists.
+
+### Changed
+- Every profile without a photo gets its own colourful picture.
+- A reaction flies from where you tapped and lands next to the song.
+- The friends shelf on Home is a slim row.
+- Liked songs and YouTube's own mixes use Akış covers; playlists show whether they are synced.
+- Tablet: Add friend and Settings sit properly in the middle.
+
 ## [0.4.0] - 2026-12-12
 ### Added
 - Friends: an optional Akış Sound account (Google or username with a recovery phrase) for friends and playlist backup.
