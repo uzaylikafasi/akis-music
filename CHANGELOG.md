@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.5.1] - 2026-12-13
+### Added
+- Lyric cards in two looks: Night (large italic serif) and Sleeve (the cover large, the lines under it). The fonts are built into the app, so a card looks the same on every phone.
+
+### Changed
+- Floating bubble: a small panel opens next to the bubble, with a volume slider; the send button is gone. It no longer blinks between songs and stays open when you pause from it.
+- The small waves on covers follow the music that is playing.
+- The thin wave above the seek bar is gone.
+
+### Fixed
+- After sharing lyrics, the picked line no longer stays highlighted.
+- Lyrics that could not be fetched while offline are looked up again instead of staying hidden for a week.
+- A song is no longer skipped when YouTube is briefly busy; playback waits and tries again.
+- Turning loudness boost off leaves the sound untouched.
+- Signing out after the session expired now finishes properly.
+- Very large profile photos no longer crash the app, and sideways photos are turned upright.
+- A song you unliked on YouTube is no longer liked again.
+- Server refusals no longer show up as "no connection".
+- The bubble appears when playback starts from headphones or Bluetooth, and comes back on screen after rotating.
+
 ## [0.5.0] - 2026-12-12
 ### Added
 - Stories: share last month's recap with friends for 24 hours; rings at the top of the Friends page.
