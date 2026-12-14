@@ -1,5 +1,30 @@
 # Changelog
 
+## [0.6.0] - 2026-12-14
+### Added
+- Move playlists in from other services: Spotify (with your own developer key, and optional two-way sync), Deezer profiles and favorites, Last.fm loved and top tracks, ListenBrainz playlists, CSV exports, M3U, XSPF and JSPF files, or a pasted list. Each song is matched on YouTube Music and you can review the matches before saving. Settings › Linked accounts.
+- Playlists without a cover show the first four songs' covers as a grid, in the library, on the playlist page and when sharing.
+- Lyrics can be translated into any of 19 languages; by default they follow the app's language.
+
+### Changed
+- Smoother lists and lighter cover loading; less work in the background while paused.
+- Download progress no longer reads the disk every second.
+
+### Fixed
+- Album songs showed the play count ("5.2M plays") instead of the artist.
+- Songs under the top artist in search had no artist.
+- Listening shelves on Home appear after the first play.
+- The keyboard closes after searching or tapping a result.
+- The lyrics bar title and the landscape sidebar are no longer cut off.
+- Black borders around some artist banners are trimmed.
+- Dropping the floating bubble after a quick drag no longer restarts the song.
+- The liked-songs heart was white on white in the dark theme.
+- Android 8: the app no longer crashes when the Google sign-in page closes.
+- Replay after the queue ended, play-next while shuffled, repeat-one with skipped outros, and retry after an error all play the right song.
+- A damaged settings or account file no longer stops the app from starting.
+- Playlist backups are written in one step, so an interrupted sync leaves no half lists.
+- Several sync fixes: empty lists are sent, one refused list no longer stops the rest, no copies after signing in again.
+
 ## [0.5.1] - 2026-12-13
 ### Added
 - Lyric cards in two looks: Night (large italic serif) and Sleeve (the cover large, the lines under it). The fonts are built into the app, so a card looks the same on every phone.
