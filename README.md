@@ -2,190 +2,192 @@
 
 <img src="./.github/icon.svg" alt="" width="72" height="72">
 
-<h1>Akış Sound</h1>
+<h1>Akış Music</h1>
 
 <p>
-  <a href="https://github.com/uzaylikafasi/akis-sound/releases/latest"><b>Download</b></a>
+  <a href="https://github.com/uzaylikafasi/akis-sound/releases/latest"><b>İndir</b></a>
   ·
-  <a href="./CHANGELOG.md">Changelog</a>
+  <a href="./CHANGELOG.md">Sürüm notları</a>
   ·
-  <a href="#faq">FAQ</a>
+  <a href="#sss">SSS</a>
   ·
-  <a href="https://github.com/uzaylikafasi/akis-sound/issues">Report a bug</a>
+  <a href="https://github.com/uzaylikafasi/akis-sound/issues">Hata bildir</a>
 </p>
 
-[![Release](https://img.shields.io/github/v/release/uzaylikafasi/akis-sound?style=flat-square&label=release)](https://github.com/uzaylikafasi/akis-sound/releases/latest)
-![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Downloads](https://img.shields.io/github/downloads/uzaylikafasi/akis-sound/total?style=flat-square&label=downloads)
-![Languages](https://img.shields.io/badge/languages-7-blue?style=flat-square)
+[![Sürüm](https://img.shields.io/github/v/release/uzaylikafasi/akis-sound?style=flat-square&label=sürüm)](https://github.com/uzaylikafasi/akis-sound/releases/latest)
+![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
+![İndirme](https://img.shields.io/github/downloads/uzaylikafasi/akis-sound/total?style=flat-square&label=indirme)
+![Diller](https://img.shields.io/badge/dil-7-blue?style=flat-square)
 
-### A clean, ad-free YouTube Music player for Android
+### Android için sade, reklamsız YouTube Music oynatıcısı
 
-Phones and tablets, one app. Synced lyrics, a real queue, an equalizer and your library, without the clutter.
+Telefon ve tablet için tek uygulama. Senkron şarkı sözleri, düzgün çalışan bir sıra, ekolayzer ve kitaplığın; gereksiz hiçbir şey yok.
 
 </div>
 
 <div align="center">
   <table>
     <tr>
-      <td colspan="4"><img alt="Now playing on a tablet" src="./.github/screenshots/tablet-2-now-playing.png"></td>
+      <td colspan="4"><img alt="Tablette şimdi çalıyor" src="./.github/screenshots/tablet-2-now-playing.png"></td>
     </tr>
     <tr>
-      <td width="25%"><img alt="Home" src="./.github/screenshots/phone-1-home.png"></td>
-      <td width="25%"><img alt="Now playing" src="./.github/screenshots/phone-7-now-playing.png"></td>
-      <td width="25%"><img alt="Synced lyrics" src="./.github/screenshots/phone-10-lyrics.png"></td>
-      <td width="25%"><img alt="Queue" src="./.github/screenshots/phone-11-queue.png"></td>
+      <td width="25%"><img alt="Ana sayfa" src="./.github/screenshots/phone-1-home.png"></td>
+      <td width="25%"><img alt="Şimdi çalıyor" src="./.github/screenshots/phone-7-now-playing.png"></td>
+      <td width="25%"><img alt="Senkron sözler" src="./.github/screenshots/phone-10-lyrics.png"></td>
+      <td width="25%"><img alt="Sıra" src="./.github/screenshots/phone-11-queue.png"></td>
     </tr>
   </table>
 </div>
 <div align="center">
-  <sub>Colors follow the cover art of what is playing. Every screen also comes in light.</sub>
+  <sub>Renkler çalan şarkının kapağına uyar. Her ekranın açık teması da var.</sub>
 </div>
 
-## Why Akış Sound?
+## Neden Akış Music?
 
-Most YouTube Music clients either copy the official app, ads and auto-generated shelves included, or strip it down to a search box. Akış Sound sits in between: a calm, dense interface where your own listening comes first, with the features a daily music player needs and nothing that gets in the way.
+YouTube Music istemcilerinin çoğu ya reklamları ve otomatik bölümleriyle resmî uygulamayı kopyalıyor ya da arama kutusundan ibaret kalıyor. Akış Music ikisinin arasında duruyor: kendi dinlediklerinin öne çıktığı sakin ve yoğun bir arayüz, günlük kullanımda gereken özellikler ve yolunu kesen hiçbir şey.
 
-- **No ads, no feed.** Home shows what you actually listen to: quick picks, recently played and your likes.
-- **Works without an account.** Likes, playlists, history and stats live on the device. Sign in only if you want your YouTube Music library.
-- **Made for tablets too.** A real two-pane layout with a sidebar, not a stretched phone screen.
+- **Reklam yok, akış yok.** Ana sayfa gerçekten dinlediklerini gösterir: hızlı seçimler, son çalınanlar ve beğendiklerin.
+- **Hesapsız çalışır.** Beğeniler, çalma listeleri, geçmiş ve istatistikler cihazda durur. YouTube Music kitaplığını istersen giriş yaparsın.
+- **Tablet için de yapıldı.** Yan çubuklu, gerçek iki bölmeli bir düzen var; telefon ekranı büyütülmüş gibi durmaz.
 
-## Features
+## Özellikler
 
-### Listening
-- Search with suggestions, filters (songs, videos, albums, artists, playlists) and recent searches.
-- Album, artist, playlist and song pages with play, shuffle and radio.
-- Gapless playback and a cache, so replays do not touch the network.
-- Endless radio: when the queue runs out, similar songs keep coming.
-- Sleep timer, bookmarks inside a song, and "play next" that goes right after the current song.
+### Dinleme
+- Öneriler, filtreler (şarkı, video, albüm, sanatçı, çalma listesi) ve son aramalarla arama.
+- Albüm, sanatçı, çalma listesi ve şarkı sayfalarında çal, karıştır ve radyo düğmeleri.
+- Aralıksız çalma ve önbellek; tekrar dinlemeler ağa hiç dokunmaz.
+- Bitmeyen radyo: sıra bittiğinde benzer şarkılar gelmeye devam eder.
+- Uyku zamanlayıcısı, şarkı içinde işaretler ve çalan şarkının hemen ardına ekleyen “sıradaki olarak çal”.
 
-### Lyrics
-- Synced lyrics that follow the song line by line, with a karaoke highlight.
-- Tap a line to jump there; nudge the timing with −/+ if it drifts.
-- Translation and romanization for lyrics in other scripts.
-- Falls back to LRCLIB when YouTube Music has no synced lyrics.
+### Şarkı sözleri
+- Şarkıyı satır satır izleyen senkron sözler ve karaoke vurgusu.
+- Bir satıra dokununca oraya atlarsın; zamanlama kayarsa −/+ ile düzeltirsin.
+- Başka alfabelerdeki sözler için çeviri ve Latin harfleriyle yazım.
+- YouTube Music’te senkron söz yoksa LRCLIB’e bakılır.
 
-### Queue
-- Drag to reorder, swipe to remove, see what already played.
-- Multi-select from any list: add to queue, play next, like, add to a playlist.
+### Sıra
+- Sürükleyerek sırala, kaydırarak çıkar, çalınanları gör.
+- Her listeden çoklu seçim: sıraya ekle, sıradaki olarak çal, beğen, çalma listesine ekle.
 
-### Library
-- Liked songs, playlists, albums and followed artists from your YouTube Music account.
-- Local playlists, pinned albums, artists and playlists, and offline downloads inside the app.
-- Edit your playlists: reorder, remove songs, rename, delete.
+### Kitaplık
+- YouTube Music hesabındaki beğenilen şarkılar, çalma listeleri, albümler ve takip ettiğin sanatçılar.
+- Yerel çalma listeleri, sabitlenen albüm, sanatçı ve listeler, uygulama içinde çevrimdışı indirmeler.
+- Listelerini düzenle: sırala, şarkı çıkar, yeniden adlandır, sil.
 
-### Sound
-- 10-band equalizer with presets, bass and treble.
-- Loudness normalization so every song plays at a similar level.
-- Volume boost with a limiter, for quiet recordings and weak speakers.
-- Skip silence, and SponsorBlock to skip non-music parts of videos.
+### Ses
+- Hazır ayarlı 10 bantlı ekolayzer, bas ve tiz ayarı.
+- Ses düzeyi eşitleme: her şarkı benzer düzeyde çalar.
+- Sınırlayıcılı ses yükseltme; kısık kayıtlar ve zayıf hoparlörler için.
+- Sessizliği atlama ve videolardaki müzik dışı bölümleri atlayan SponsorBlock.
 
-### Stats
-- Weekly, monthly and yearly listening stats from your own history: top songs, artists, hours and streaks.
-- Kept on your device; nothing is uploaded.
+### İstatistikler
+- Kendi geçmişinden haftalık, aylık ve yıllık dinleme istatistikleri: en çok dinlenen şarkılar, sanatçılar, saatler ve seriler.
+- Cihazında kalır, hiçbir şey yüklenmez.
 
-### Everywhere
-- Notification with like and mute buttons, lock screen and headphone controls.
-- Android Auto: recent songs, quick picks, likes, playlists and voice search.
-- Scrobbling to Last.fm and ListenBrainz, offline plays are sent later.
-- YouTube and YouTube Music links open straight in the app.
+### Her yerde
+- Beğenme ve sessize alma düğmeli bildirim, kilit ekranı ve kulaklık kontrolleri.
+- Android Auto: son çalınanlar, hızlı seçimler, beğeniler, çalma listeleri ve sesle arama.
+- Last.fm ve ListenBrainz’e scrobble; çevrimdışı dinlemeler sonra gönderilir.
+- YouTube ve YouTube Music bağlantıları doğrudan uygulamada açılır.
 
-### Friends
-- An optional Akış Sound account, only for friends and playlist backup: sign in with Google or just a username.
-- See what friends are playing right now and react with one tap.
-- Send songs, albums and playlists with a note; replies land in your inbox.
-- Profiles show how much your taste matches and the artists you share.
-- Your own playlists are backed up to your account.
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="33%"><img alt="Friends" src="./.github/screenshots/social-3-friends.png"></td>
-      <td width="33%"><img alt="Profile" src="./.github/screenshots/social-5-profile.png"></td>
-      <td width="33%"><img alt="Inbox" src="./.github/screenshots/social-6-inbox.png"></td>
-    </tr>
-  </table>
-</div>
-
-### Themes
-- Eight color themes: Default, Ocean, Forest, Amethyst, Rose, Amber, Nord and Paper.
-- Default follows the system or stays dark or light, with an optional pure black mode.
-- Adaptive theme colors the app from the cover of the playing song.
+### Arkadaşlar
+- İsteğe bağlı bir Akış Music hesabı; yalnızca arkadaşlık ve çalma listesi yedeği için. Google ile ya da yalnızca kullanıcı adıyla giriş yapılır.
+- Arkadaşlarının şu an ne çaldığını gör, tek dokunuşla tepki ver.
+- Şarkı, albüm ve çalma listelerini notla gönder; yanıtlar gelen kutuna düşer.
+- Profillerde müzik zevklerinizin ne kadar uyuştuğu ve ortak sanatçılar görünür.
+- Kendi çalma listelerin hesabına yedeklenir.
 
 <div align="center">
   <table>
     <tr>
-      <td width="33%"><img alt="Ocean theme" src="./.github/screenshots/theme-ocean.png"></td>
-      <td width="33%"><img alt="Rose theme" src="./.github/screenshots/theme-rose.png"></td>
-      <td width="33%"><img alt="Paper theme" src="./.github/screenshots/theme-paper.png"></td>
+      <td width="33%"><img alt="Arkadaşlar" src="./.github/screenshots/social-3-friends.png"></td>
+      <td width="33%"><img alt="Profil" src="./.github/screenshots/social-5-profile.png"></td>
+      <td width="33%"><img alt="Gelen kutusu" src="./.github/screenshots/social-6-inbox.png"></td>
     </tr>
   </table>
 </div>
 
-## More screenshots
+### Temalar
+- Sekiz renk teması: Varsayılan, Okyanus, Orman, Ametist, Gül, Kehribar, Nord ve Kâğıt.
+- Varsayılan tema sisteme uyar ya da hep koyu veya açık kalır; isteğe bağlı saf siyah modu da var.
+- Uyarlanabilir tema, uygulamayı çalan şarkının kapağına göre renklendirir.
 
 <div align="center">
   <table>
     <tr>
-      <td width="25%"><img alt="Album" src="./.github/screenshots/phone-4-album.png"></td>
-      <td width="25%"><img alt="Artist" src="./.github/screenshots/phone-5-artist.png"></td>
-      <td width="25%"><img alt="Search" src="./.github/screenshots/phone-3-search-results.png"></td>
-      <td width="25%"><img alt="Song details" src="./.github/screenshots/phone-14-song.png"></td>
-    </tr>
-    <tr>
-      <td colspan="4"><img alt="Home on a tablet" src="./.github/screenshots/tablet-1-home.png"></td>
+      <td width="33%"><img alt="Okyanus teması" src="./.github/screenshots/theme-ocean.png"></td>
+      <td width="33%"><img alt="Gül teması" src="./.github/screenshots/theme-rose.png"></td>
+      <td width="33%"><img alt="Kâğıt teması" src="./.github/screenshots/theme-paper.png"></td>
     </tr>
   </table>
 </div>
 
-## Install
+## Diğer ekran görüntüleri
 
-1. Download the latest `akis-x.y.z.apk` from [Releases](https://github.com/uzaylikafasi/akis-sound/releases/latest).
-2. Open it and allow installing from this source when Android asks.
-3. That's it. Akış Sound checks this page for new versions and offers to update itself; you can also check by hand under Settings › About.
+<div align="center">
+  <table>
+    <tr>
+      <td width="25%"><img alt="Albüm" src="./.github/screenshots/phone-4-album.png"></td>
+      <td width="25%"><img alt="Sanatçı" src="./.github/screenshots/phone-5-artist.png"></td>
+      <td width="25%"><img alt="Arama" src="./.github/screenshots/phone-3-search-results.png"></td>
+      <td width="25%"><img alt="Şarkı ayrıntıları" src="./.github/screenshots/phone-14-song.png"></td>
+    </tr>
+    <tr>
+      <td colspan="4"><img alt="Tablette ana sayfa" src="./.github/screenshots/tablet-1-home.png"></td>
+    </tr>
+  </table>
+</div>
 
-## Languages
+## Kurulum
 
-English, Türkçe, Deutsch, Español, Français, Português (Brasil) and Русский. Pick one under Settings › Appearance › Language, or follow the phone's language.
+1. En son `akis-x.y.z.apk` dosyasını [Sürümler](https://github.com/uzaylikafasi/akis-sound/releases/latest).
+2. Dosyayı aç; Android sorarsa bu kaynaktan kurulumuna izin ver.
+3. Hepsi bu. Akış Music yeni sürümler için bu sayfaya bakar ve kendini güncellemeyi önerir; elle de Ayarlar › Hakkında bölümünden kontrol edebilirsin.
 
-## FAQ
+## Diller
 
-**Do I need a YouTube Music account?**
-No. Everything works signed out. Signing in brings your library, likes and playlists, and lets you edit them.
+English, Türkçe, Deutsch, Español, Français, Português (Brasil) ve Русский. Ayarlar › Görünüm › Dil bölümünden seçebilir ya da telefonun diline uydurabilirsin.
 
-**Does it need YouTube Music Premium?**
-No. With Premium, audio quality goes up to 256 kbps.
+<a id="sss"></a>
 
-**Can I download songs?**
-You can save songs for offline listening inside the app. They are not exported as files.
+## Sık sorulan sorular
 
-**Where is my data?**
-On your phone. Stats, history and settings never leave the device. If you create an Akış Sound account, your friends, what you share and your backed-up playlists are kept on our server; see the [privacy policy](https://akis.uzayliakafasi.com/privacy). Deleting the account removes all of it.
+**YouTube Music hesabı gerekiyor mu?**
+Hayır. Her şey giriş yapmadan da çalışır. Giriş yapınca kitaplığın, beğenilerin ve çalma listelerin gelir, onları düzenleyebilirsin.
 
-**Which Android versions work?**
-Android 7 and newer. On older or low-memory phones a light mode turns down effects so the app stays smooth.
+**YouTube Music Premium şart mı?**
+Hayır. Premium varsa ses kalitesi 256 kbps’ye kadar çıkar.
 
-**I had the app before 0.4.0. What changes?**
-The app got a new package name, so 0.4.0 installs as a new app next to the old one. Open it once: your history, likes, bookmarks, settings and sign-in come over by themselves. Then remove the old app from the card on the home screen.
+**Şarkı indirebilir miyim?**
+Şarkıları uygulama içinde çevrimdışı dinlemek için kaydedebilirsin. Dosya olarak dışarı aktarılmaz.
 
-**How do updates work?**
-The app looks at the latest release on this page, downloads the APK and hands it to Android's installer. You confirm the install. You can turn the automatic check off.
+**Verilerim nerede?**
+Telefonunda. İstatistikler, geçmiş ve ayarlar cihazından çıkmaz. Akış Music hesabı açarsan arkadaşların, paylaştıkların ve yedeklenen çalma listelerin sunucumuzda tutulur; [gizlilik politikasına](https://akis.uzayliakafasi.com/privacy) bakabilirsin. Hesabı silince hepsi silinir.
 
-## Built with
+**Hangi Android sürümleri destekleniyor?**
+Android 7 ve üzeri. Eski ya da belleği az telefonlarda hafif mod efektleri kısar, uygulama akıcı kalır.
 
-| Part | Used |
+**Uygulamayı 0.4.0’dan önce kullanıyordum. Ne değişiyor?**
+Uygulamanın paket adı değişti, bu yüzden 0.4.0 eskisinin yanına yeni bir uygulama olarak kurulur. Bir kez aç: geçmişin, beğenilerin, işaretlerin, ayarların ve girişin kendiliğinden gelir. Sonra eski uygulamayı ana ekrandaki karttan kaldırabilirsin.
+
+**Güncellemeler nasıl çalışıyor?**
+Uygulama bu sayfadaki son sürüme bakar, APK’yı indirir ve Android’in yükleyicisine verir. Kurulumu sen onaylarsın. Otomatik kontrolü kapatabilirsin.
+
+## Kullanılanlar
+
+| Bölüm | Kullanılan |
 |---|---|
-| Language | Kotlin |
-| UI | Jetpack Compose, Lucide icons, Inter |
-| Playback | AndroidX Media3 (ExoPlayer, MediaSession) |
+| Dil | Kotlin |
+| Arayüz | Jetpack Compose, Lucide icons, Inter |
+| Çalma | AndroidX Media3 (ExoPlayer, MediaSession) |
 | YouTube Music | InnerTubeX |
-| Storage | Room, DataStore |
-| Network and images | OkHttp, Ktor, Coil |
-| Lyrics | YouTube Music, LRCLIB |
+| Depolama | Room, DataStore |
+| Ağ ve görseller | OkHttp, Ktor, Coil |
+| Şarkı sözleri | YouTube Music, LRCLIB |
 
 > [!NOTE]
-> Akış Sound is an independent project and is not affiliated with YouTube or Google.
+> Akış Music bağımsız bir projedir; YouTube veya Google ile bağlantısı yoktur.
 
-## Feedback
+## Geri bildirim
 
-Found a bug or want a feature? [Open an issue](https://github.com/uzaylikafasi/akis-sound/issues). Settings › About › Save error log writes a log you can attach.
+Bir hata mı buldun ya da bir özellik mi istiyorsun? [Konu aç](https://github.com/uzaylikafasi/akis-sound/issues). Ayarlar › Hakkında › Hata günlüğünü kaydet, ekleyebileceğin bir günlük dosyası yazar.

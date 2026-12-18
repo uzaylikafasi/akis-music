@@ -1,123 +1,123 @@
-# Changelog
+# Sürüm notları
 
 ## [0.6.0] - 2026-12-14
-### Added
-- Move playlists in from other services: Spotify (with your own developer key, and optional two-way sync), Deezer profiles and favorites, Last.fm loved and top tracks, ListenBrainz playlists, CSV exports, M3U, XSPF and JSPF files, or a pasted list. Each song is matched on YouTube Music and you can review the matches before saving. Settings › Linked accounts.
-- Playlists without a cover show the first four songs' covers as a grid, in the library, on the playlist page and when sharing.
-- Lyrics can be translated into any of 19 languages; by default they follow the app's language.
+### Eklenenler
+- Başka servislerden çalma listesi getirebilirsin. Spotify (kendi geliştirici anahtarınla ve isteğe bağlı iki yönlü eşitlemeyle), Deezer profilleri ve favorileri, Last.fm'de sevdiğin ve en çok dinlediğin şarkılar, ListenBrainz listeleri, CSV dışa aktarımları, M3U, XSPF ve JSPF dosyaları ve yapıştırılan listeler desteklenir. Her şarkı YouTube Music'te eşleştirilir. Kaydetmeden önce eşleşmeleri inceleyebilirsin. Ayarlar › Bağlı hesaplar.
+- Kapağı olmayan çalma listelerinde ilk dört şarkının kapağı ızgara biçiminde görünür. Bu kapak kitaplıkta, liste sayfasında ve paylaşımda kullanılır.
+- Şarkı sözlerini 19 dilden birine çevirebilirsin. Varsayılan olarak uygulamanın dili kullanılır.
 
-### Changed
-- Smoother lists and lighter cover loading; less work in the background while paused.
-- Download progress no longer reads the disk every second.
+### Değişenler
+- Listeler daha akıcı, kapakları yüklemek daha az işlem gerektiriyor. Müzik duraklatıldığında arka planda daha az işlem yapılıyor.
+- İndirme ilerlemesini göstermek için disk artık her saniye okunmuyor.
 
-### Fixed
-- Album songs showed the play count ("5.2M plays") instead of the artist.
-- Songs under the top artist in search had no artist.
-- Listening shelves on Home appear after the first play.
-- The keyboard closes after searching or tapping a result.
-- The lyrics bar title and the landscape sidebar are no longer cut off.
-- Black borders around some artist banners are trimmed.
-- Dropping the floating bubble after a quick drag no longer restarts the song.
-- The liked-songs heart was white on white in the dark theme.
-- Android 8: the app no longer crashes when the Google sign-in page closes.
-- Replay after the queue ended, play-next while shuffled, repeat-one with skipped outros, and retry after an error all play the right song.
-- A damaged settings or account file no longer stops the app from starting.
-- Playlist backups are written in one step, so an interrupted sync leaves no half lists.
-- Several sync fixes: empty lists are sent, one refused list no longer stops the rest, no copies after signing in again.
+### Düzeltmeler
+- Albümdeki şarkılar sanatçı adı yerine çalma sayısı (“5.2M kez çalındı”) gösteriyordu.
+- Aramada en iyi eşleşen sanatçının altındaki şarkılarda sanatçı adı görünmüyordu.
+- Ana sayfadaki dinleme bölümleri ilk şarkı çalındıktan sonra görünür.
+- Arama yapınca veya bir sonuca dokununca klavye kapanır.
+- Şarkı sözü çubuğundaki başlık ve yatay ekrandaki yan çubuk kesilmiyor.
+- Bazı sanatçı görsellerinin çevresindeki siyah kenarlar kırpılıyor.
+- Baloncuğu hızla sürükleyip bırakınca şarkı baştan başlamıyor.
+- Koyu temada beğenilen şarkıların kalp simgesi beyaz zemin üzerinde beyaz kalıyordu.
+- Android 8'de Google giriş sayfası kapanınca uygulama çökmüyor.
+- Sıra bittikten sonra yeniden çalarken, karışık sıraya sıradaki şarkıyı eklerken, son kısımları atlayıp tek şarkıyı tekrarlarken veya hata sonrası yeniden denerken doğru şarkı çalıyor.
+- Bozuk bir ayar veya hesap dosyası uygulamanın açılmasını engellemiyor.
+- Çalma listesi yedekleri tek adımda yazılıyor. Eşitleme yarıda kesilse bile eksik liste kalmıyor.
+- Eşitlemede boş listeler de gönderiliyor. Bir listenin reddedilmesi diğerlerini durdurmuyor. Yeniden giriş yapınca listeler çoğalmıyor.
 
 ## [0.5.1] - 2026-12-13
-### Added
-- Lyric cards in two looks: Night (large italic serif) and Sleeve (the cover large, the lines under it). The fonts are built into the app, so a card looks the same on every phone.
+### Eklenenler
+- Şarkı sözü kartlarına iki tasarım eklendi. Gece, büyük ve yatık tırnaklı yazı kullanır. Plak, kapağı büyük gösterir ve sözleri altına koyar. Yazı tipleri uygulamaya dâhil olduğu için kart her telefonda aynı görünür.
 
-### Changed
-- Floating bubble: a small panel opens next to the bubble, with a volume slider; the send button is gone. It no longer blinks between songs and stays open when you pause from it.
-- The small waves on covers follow the music that is playing.
-- The thin wave above the seek bar is gone.
+### Değişenler
+- Baloncuğun yanında ses düzeyi kaydırıcısı olan küçük bir panel açılıyor. Gönderme düğmesi kaldırıldı. Panel şarkı geçişlerinde yanıp sönmüyor ve müziği panelden duraklattığında açık kalıyor.
+- Kapaklardaki küçük dalgalar çalan müziğe uyuyor.
+- İlerleme çubuğunun üzerindeki ince dalga kaldırıldı.
 
-### Fixed
-- After sharing lyrics, the picked line no longer stays highlighted.
-- Lyrics that could not be fetched while offline are looked up again instead of staying hidden for a week.
-- A song is no longer skipped when YouTube is briefly busy; playback waits and tries again.
-- Turning loudness boost off leaves the sound untouched.
-- Signing out after the session expired now finishes properly.
-- Very large profile photos no longer crash the app, and sideways photos are turned upright.
-- A song you unliked on YouTube is no longer liked again.
-- Server refusals no longer show up as "no connection".
-- The bubble appears when playback starts from headphones or Bluetooth, and comes back on screen after rotating.
+### Düzeltmeler
+- Şarkı sözü paylaşıldıktan sonra seçilen satır vurgulu kalmıyor.
+- Çevrimdışıyken alınamayan sözler bir hafta gizli kalmıyor ve yeniden aranıyor.
+- YouTube kısa süreliğine meşgulse şarkı atlanmıyor. Oynatıcı bekleyip yeniden deniyor.
+- Ses yükseltmeyi kapatınca sese müdahale edilmiyor.
+- Oturum süresi dolduktan sonra çıkış işlemi düzgün tamamlanıyor.
+- Çok büyük profil fotoğrafları uygulamayı çökertmiyor, yan dönmüş fotoğraflar da düzeltiliyor.
+- YouTube'da beğenini geri aldığın şarkı yeniden beğenilmiyor.
+- Sunucunun reddettiği işlemler “Bağlantı yok” hatası olarak gösterilmiyor.
+- Çalma kulaklıktan veya Bluetooth üzerinden başlatıldığında baloncuk görünüyor. Ekranı döndürdüğünde yeniden yerine geliyor.
 
 ## [0.5.0] - 2026-12-12
-### Added
-- Stories: share last month's recap with friends for 24 hours; rings at the top of the Friends page.
-- Share status: a story card with the cover and the lyric lines you pick, straight to an Instagram story, WhatsApp or the gallery.
-- Floating bubble over other apps: swipe for next or previous, tap for a small player. Size, shape, animation and opacity in Settings (off by default).
-- Volume button and slider in the player, an optional volume indicator, and an animated waveform; each can be turned off in Settings.
-- Share playlists by link or code; add one with "Add playlist by code" in Library. Your own playlists can be sent to a friend with their songs.
-- The recovery phrase can be shown again or replaced with a new one (Profile › Edit).
-- Remove other people's playlists and albums from your library, unfollow artists.
+### Eklenenler
+- Hikâyelerde geçen ayın özetini arkadaşlarınla 24 saatliğine paylaşabilirsin. Hikâye halkaları Arkadaşlar sayfasının üstünde görünür.
+- Durum paylaşırken kapak ve seçtiğin sözlerden bir hikâye kartı oluşturabilirsin. Kartı doğrudan Instagram hikâyesine, WhatsApp'a veya galeriye gönderebilirsin.
+- Diğer uygulamaların üzerinde duran baloncuğu kaydırarak sonraki veya önceki şarkıya geçebilir, dokunarak küçük oynatıcıyı açabilirsin. Boyutunu, şeklini, animasyonunu ve saydamlığını Ayarlar'dan değiştirebilirsin. Baloncuk varsayılan olarak kapalıdır.
+- Oynatıcıya ses düğmesi, ses kaydırıcısı, isteğe bağlı ses düzeyi göstergesi ve hareketli ses dalgası eklendi. Her birini Ayarlar'dan kapatabilirsin.
+- Çalma listelerini bağlantıyla veya kodla paylaşabilirsin. Kitaplık'taki “Kodla liste ekle” ile paylaşılan listeyi ekleyebilirsin. Kendi listelerini içindeki şarkılarla birlikte bir arkadaşına gönderebilirsin.
+- Profil › Düzenle bölümünden kurtarma ifadesini yeniden görebilir veya yenisiyle değiştirebilirsin.
+- Başkalarının çalma listelerini ve albümlerini kitaplığından kaldırabilir, sanatçıları takipten çıkabilirsin.
 
-### Changed
-- Every profile without a photo gets its own colourful picture.
-- A reaction flies from where you tapped and lands next to the song.
-- The friends shelf on Home is a slim row.
-- Liked songs and YouTube's own mixes use Akış covers; playlists show whether they are synced.
-- Tablet: Add friend and Settings sit properly in the middle.
+### Değişenler
+- Fotoğrafı olmayan her profile kendine özgü, renkli bir görsel atanıyor.
+- Tepki, dokunduğun yerden şarkının yanına uçuyor.
+- Ana sayfadaki arkadaşlar bölümü ince bir satır olarak gösteriliyor.
+- Beğenilen şarkılar ve YouTube'un kendi karışımları Akış kapaklarını kullanıyor. Çalma listelerinde eşitlenip eşitlenmedikleri gösteriliyor.
+- Tablette “Arkadaş ekle” ve “Ayarlar” düzgün biçimde ortalanıyor.
 
 ## [0.4.0] - 2026-12-12
-### Added
-- Friends: an optional Akış Sound account (Google or username with a recovery phrase) for friends and playlist backup.
-- See what friends are playing live, react with one tap, and find friends by username, QR code or link.
-- Send songs, albums and playlists to friends with a note; an inbox with reactions.
-- Profiles with a taste match and shared artists; a friends shelf on Home.
-- Light mode for older and low-memory phones (Settings › Appearance), on by itself when needed.
+### Eklenenler
+- Arkadaş eklemek ve çalma listelerini yedeklemek için isteğe bağlı bir Akış Sound hesabı açabilirsin. Google ile veya kullanıcı adı ve kurtarma ifadesiyle giriş yapabilirsin.
+- Arkadaşlarının o anda ne dinlediğini görebilir, tek dokunuşla tepki verebilir ve kullanıcı adı, QR kodu ya da bağlantıyla arkadaş bulabilirsin.
+- Arkadaşlarına notla birlikte şarkı, albüm ve çalma listesi gönderebilirsin. Gelen kutusundakilere tepki verebilirsin.
+- Profillerde müzik zevklerinizin ne kadar uyuştuğu ve ortak sanatçılar görünür. Ana sayfada arkadaşlar bölümü var.
+- Eski veya belleği az telefonlar için Ayarlar › Görünüm bölümüne “Hafif mod” eklendi. Gerektiğinde kendiliğinden açılır.
 
-### Changed
-- New package name: 0.4.0 installs as a new app and brings your data over from the old one on first launch.
-- Works on Android 7 and newer (was Android 8).
-- Lyrics translation translates lines that run on as one sentence, so the meaning holds.
-- Radio and shuffle keep the playing song going instead of restarting it.
+### Değişenler
+- Paket adı değişti. 0.4.0 yeni bir uygulama olarak kurulur ve ilk açılışta eski uygulamadaki verilerini taşır.
+- Android 7 ve üzeri sürümlerde çalışır. Önceden alt sınır Android 8'di.
+- Şarkı sözlerinde birden fazla satıra yayılan cümleler, anlamı korumak için tek cümle olarak çevrilir.
+- Radyo veya karışık çalma açılınca çalan şarkı kaldığı yerden devam eder.
 
-### Fixed
-- Playlists of other people no longer offer delete, edit or remove-from-list.
-- Settings are respected when headphones or Bluetooth start playback.
-- Pause works while a song is loading; "stop at end of song" no longer lingers.
-- Likes made offline are no longer lost on the next sync.
-- Shuffle reshuffles even when the new list has the same length.
+### Düzeltmeler
+- Başkalarının çalma listelerinde silme, düzenleme ve listeden çıkarma seçenekleri gösterilmiyor.
+- Çalma kulaklıktan veya Bluetooth üzerinden başlatıldığında ayarlar uygulanıyor.
+- Şarkı yüklenirken duraklatılabiliyor. “Şarkının sonunda” seçeneği takılı kalmıyor.
+- Çevrimdışı eklenen beğeniler sonraki eşitlemede kaybolmuyor.
+- Yeni liste öncekiyle aynı uzunlukta olsa bile sıra yeniden karıştırılıyor.
 
 ## [0.3.1] - 2026-12-11
-### Fixed
-- A playlist made in the app shows up in the library right away, without waiting for YouTube.
-- The playlist list refreshes on every visit, so playlists made on other devices appear too.
+### Düzeltmeler
+- Uygulamada oluşturulan çalma listesi YouTube'u beklemeden kitaplıkta görünüyor.
+- Çalma listeleri ekranı her ziyaret edildiğinde yenileniyor. Böylece başka cihazlarda oluşturduğun listeler de görünüyor.
 
 ## [0.3.0] - 2026-12-11
-### Added
-- Color themes: Ocean, Forest, Amethyst, Rose, Amber, Nord and Paper, picked in Settings > Appearance. Default keeps the dark, light and pure black options.
+### Eklenenler
+- Ayarlar > Görünüm bölümüne Okyanus, Orman, Ametist, Gül, Kehribar, Nord ve Kâğıt renk temaları eklendi. Varsayılan tema Koyu, Açık ve Saf siyah seçeneklerini koruyor.
 
 ## [0.2.2] - 2026-12-11
-### Changed
-- Bookmark markers on the seek bar are now small pin shapes (square head, pointed tip).
-- Bookmark chips under the seek bar take much less space.
+### Değişenler
+- İlerleme çubuğundaki işaretler artık kare başlı, sivri uçlu küçük iğneler biçiminde.
+- İlerleme çubuğunun altındaki işaret düğmeleri çok daha az yer kaplıyor.
 
 ## [0.2.1] - 2026-12-11
-### Changed
-- The app is now called Akış Sound.
-- YouTube Music texts (section titles, subtitles) follow the app language.
-- Artist releases are sorted into albums and singles in every language.
+### Değişenler
+- Uygulamanın adı Akış Sound oldu.
+- YouTube Music metinleri (bölüm başlıkları ve alt başlıklar) uygulamanın diline uyuyor.
+- Sanatçıların yayımladığı kayıtlar her dilde albümler ve tekliler olarak ayrılıyor.
 
 ## [0.2.0] - 2026-12-11
-### Added
-- Choose the app language: English, Türkçe, Deutsch, Español, Français, Português (Brasil), Русский.
-- Automatic updates from GitHub releases (Settings › About).
-- Like and mute buttons in the media notification.
-- Follow and unfollow artists; followed artists show up in the library.
-- Editing YouTube Music playlists: reorder, remove, rename, delete.
+### Eklenenler
+- Uygulama dilini seçebilirsin. English, Türkçe, Deutsch, Español, Français, Português (Brasil), Русский.
+- GitHub sürümlerinden otomatik güncelleme (Ayarlar › Hakkında).
+- Medya bildirimine beğenme ve sessize alma düğmeleri eklendi.
+- Sanatçıları takip edebilir veya takipten çıkabilirsin. Takip ettiğin sanatçılar kitaplıkta görünür.
+- YouTube Music çalma listelerini düzenleyebilirsin. Şarkıları sıralayabilir veya çıkarabilir, listenin adını değiştirebilir ya da listeyi silebilirsin.
 
-### Changed
-- Volume boost now works inside the player with a limiter, the same on every device.
-- Smaller pinned items and a new pin icon.
-- Home shows only your own shelves.
+### Değişenler
+- Ses yükseltme artık oynatıcının içinde bir sınırlayıcıyla çalışıyor ve her cihazda aynı sonucu veriyor.
+- Sabitlenen öğeler küçüldü ve sabitleme simgesi yenilendi.
+- Ana sayfada yalnızca kendi bölümlerin gösteriliyor.
 
-### Fixed
-- Library albums and artists for listeners without an account.
+### Düzeltmeler
+- Hesabı olmayan dinleyiciler için kitaplıktaki albümler ve sanatçılar düzeltildi.
 
 ## [0.1.0] - 2026-12-10
-- First release.
+- İlk sürüm.
