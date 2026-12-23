@@ -55,6 +55,8 @@ Telefonda, tablette ve bilgisayarda aynı müzik çaları kullanmak istedim: kal
 
 ### Spotify'dan geç
 
+> **Çok yakında:** Spotify hesabıyla giriş, yenilenen 0.8.0 dosyalarıyla gelecek.
+
 - Spotify hesabına giriş yap; çalma listelerini, beğendiklerini ve albümlerini işaretle, Akış'a gelsin.
 - Liste hemen açılır, şarkılar arka planda eşleştirilir. Beklemeden dinlemeye başlarsın.
 - Deezer, Apple Music, SoundCloud ve Tidal bağlantıları da Akış'ta açılır.
@@ -220,7 +222,7 @@ Hayır. Arama ve çalma giriş yapmadan çalışır. Hesabını bağlarsan kitap
 <details>
 <summary>Spotify listelerimi nasıl getiririm?</summary>
 
-Spotify hesabınla giriş yap, istediğin listeleri seç, gerisini Akış yapar. Şifreni Akış görmez, oturum yalnız cihazında durur; çalma Spotify'dan değil YouTube Music'ten olur. Bu bağlantı Spotify'ın resmî bir hizmeti değildir, Spotify bir şeyi değiştirirse bir süre çalışmayabilir. O zaman liste bağlantısı ya da CSV dosyasıyla da aktarabilirsin.
+Spotify hesabınla giriş yap, istediğin listeleri seç, gerisini Akış yapar. Şifreni Akış görmez, oturum yalnız cihazında durur; çalma Spotify'dan değil YouTube Music'ten olur. Bu yol resmî değildir. Spotify böyle yolları kullanan hesapları kısıtlayabilir; bir şeyi değiştirirse giriş bir süre çalışmayabilir. O zaman liste bağlantısı ya da CSV dosyasıyla da aktarabilirsin.
 
 </details>
 
@@ -274,7 +276,7 @@ flowchart LR
 
 | Parça | Ne kullanıldı | Neden |
 |---|---|---|
-| Dil | Kotlin | Android, masaüstü ve sunucuda aynı dil |
+| Dil | Kotlin | Android ve masaüstünde aynı dil |
 | Arayüz | Jetpack Compose, Compose Multiplatform | Telefon, tablet ve bilgisayar ekranları ortak kodda |
 | Simge ve yazı tipi | Lucide, Inter | Sade ve tutarlı görünüm |
 | Çalma (Android) | AndroidX Media3 | Bildirim, kilit ekranı ve Android Auto kontrolü hazır gelir |
@@ -283,7 +285,7 @@ flowchart LR
 | Depolama | Room, DataStore | Geçmiş, listeler ve ayarlar cihazda kalır |
 | Ağ ve görseller | OkHttp, Ktor, Coil | İstekler ve kapak resimleri |
 | Görselleştirici | projectM | MilkDrop görsellerini çizer |
-| Sunucu | Cloudflare Workers, D1 | Ayrı bir sunucu bakımı gerekmez |
+| Sunucu | TypeScript, Cloudflare Workers, D1 | Ayrı bir sunucu bakımı gerekmez |
 
 </details>
 
