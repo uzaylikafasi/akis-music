@@ -1,5 +1,7 @@
 # Sürüm notları
 
+0.7.0 ve sonrası [Sürümler](https://github.com/uzaylikafasi/akis-music/releases) sayfasında.
+
 ## [0.6.0] - 2026-12-14
 ### Eklenenler
 - Başka servislerden çalma listesi getirebilirsin. Spotify (kendi geliştirici anahtarınla ve isteğe bağlı iki yönlü eşitlemeyle), Deezer profilleri ve favorileri, Last.fm'de sevdiğin ve en çok dinlediğin şarkılar, ListenBrainz listeleri, CSV dışa aktarımları, M3U, XSPF ve JSPF dosyaları ve yapıştırılan listeler desteklenir. Her şarkı YouTube Music'te eşleştirilir. Kaydetmeden önce eşleşmeleri inceleyebilirsin. Ayarlar › Bağlı hesaplar.
