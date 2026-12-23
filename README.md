@@ -295,7 +295,10 @@ Sürümlerde nelerin değiştiği [sürüm sayfalarında](https://github.com/uza
 
 ## Geliştirenler
 
-[uzaylikafasi](https://github.com/uzaylikafasi) ve [TremuSamet](https://github.com/TremuSamet)
+- [Ömer Kaan Erdemli](https://github.com/uzaylikafasi)
+- [Samet Öztürk](https://github.com/TremuSamet)
+- Tarık Geyik
+- Mustafa Kaan Akış
 
 ## Teşekkür
 
