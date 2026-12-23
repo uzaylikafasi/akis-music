@@ -1,193 +1,200 @@
-<div align="center">
-
-<img src="./.github/icon.svg" alt="" width="72" height="72">
-
-<h1>Akış Music</h1>
-
-<p>
-  <a href="https://github.com/uzaylikafasi/akis-sound/releases/latest"><b>İndir</b></a>
-  ·
-  <a href="./CHANGELOG.md">Sürüm notları</a>
-  ·
-  <a href="#sss">SSS</a>
-  ·
-  <a href="https://github.com/uzaylikafasi/akis-sound/issues">Hata bildir</a>
+<p align="center">
+  <img src=".github/icon.svg" width="112" height="112" alt="Akış Music logosu">
 </p>
 
-[![Sürüm](https://img.shields.io/github/v/release/uzaylikafasi/akis-sound?style=flat-square&label=sürüm)](https://github.com/uzaylikafasi/akis-sound/releases/latest)
-![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
-![İndirme](https://img.shields.io/github/downloads/uzaylikafasi/akis-sound/total?style=flat-square&label=indirme)
-![Diller](https://img.shields.io/badge/dil-7-blue?style=flat-square)
+<h1 align="center">Akış Music</h1>
 
-### Android için sade, reklamsız YouTube Music oynatıcısı
+<p align="center">
+  Android, Windows ve Linux için reklamsız bir YouTube Music oynatıcısı.<br>
+  Eşzamanlı sözler, kendi kurduğun sıra ve arkadaşlarınla birlikte dinleme.
+</p>
 
-Telefon ve tablet için tek uygulama. Senkron şarkı sözleri, düzgün çalışan bir sıra, ekolayzer ve kitaplığın; gereksiz hiçbir şey yok.
+<p align="center">
+  <a href="https://github.com/uzaylikafasi/akis-music/releases/latest">
+    <img src="https://img.shields.io/badge/indir-son_s%C3%BCr%C3%BCm-111111?style=for-the-badge" alt="Son sürümü indir">
+  </a>
+</p>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/uzaylikafasi/akis-music?color=111111&label=s%C3%BCr%C3%BCm" alt="Son sürüm">
+  <img src="https://img.shields.io/badge/Android_7.0+_·_Windows_·_Linux-111111" alt="Android 7.0 ve üstü, Windows, Linux">
+  <img src="https://img.shields.io/github/downloads/uzaylikafasi/akis-music/total?color=111111&label=indirme" alt="Toplam indirme">
+</p>
 
-<div align="center">
-  <table>
-    <tr>
-      <td colspan="4"><img alt="Tablette şimdi çalıyor" src="./.github/screenshots/tablet-2-now-playing.png"></td>
-    </tr>
-    <tr>
-      <td width="25%"><img alt="Ana sayfa" src="./.github/screenshots/phone-1-home.png"></td>
-      <td width="25%"><img alt="Şimdi çalıyor" src="./.github/screenshots/phone-7-now-playing.png"></td>
-      <td width="25%"><img alt="Senkron sözler" src="./.github/screenshots/phone-10-lyrics.png"></td>
-      <td width="25%"><img alt="Sıra" src="./.github/screenshots/phone-11-queue.png"></td>
-    </tr>
-  </table>
-</div>
-<div align="center">
-  <sub>Renkler çalan şarkının kapağına uyar. Her ekranın açık teması da var.</sub>
-</div>
+> [!IMPORTANT]
+> Akış bağımsız bir projedir; YouTube veya Google ile bir bağı yoktur.
 
-## Neden Akış Music?
+<table>
+  <tr>
+    <td colspan="4"><img alt="Tablette şimdi çalıyor ekranı, yanında sözler" src=".github/screenshots/tablet-2-now-playing.png"></td>
+  </tr>
+  <tr>
+    <td width="25%"><img alt="Ana sayfa" src=".github/screenshots/phone-1-home.png"></td>
+    <td width="25%"><img alt="Telefonda şimdi çalıyor ekranı" src=".github/screenshots/phone-7-now-playing.png"></td>
+    <td width="25%"><img alt="Eşzamanlı sözler" src=".github/screenshots/phone-10-lyrics.png"></td>
+    <td width="25%"><img alt="Arkadaşların ne dinlediği" src=".github/screenshots/social-3-friends.png"></td>
+  </tr>
+</table>
 
-YouTube Music istemcilerinin çoğu ya reklamları ve otomatik bölümleriyle resmî uygulamayı kopyalıyor ya da arama kutusundan ibaret kalıyor. Akış Music ikisinin arasında duruyor: kendi dinlediklerinin öne çıktığı sakin ve yoğun bir arayüz, günlük kullanımda gereken özellikler ve yolunu kesen hiçbir şey.
+<p align="center"><a href="#neden-yaptım">Neden yaptım?</a> · <a href="#neler-yapabilirsin">Özellikler</a> · <a href="#kurulum">Kurulum</a> · <a href="#nasıl-kullanılır">Kullanım</a> · <a href="#nasıl-çalışır">Nasıl çalışır?</a> · <a href="#kullanılan-teknolojiler">Teknolojiler</a> · <a href="#sık-sorulanlar">Sık sorulanlar</a></p>
 
-- **Reklam yok, akış yok.** Ana sayfa gerçekten dinlediklerini gösterir: hızlı seçimler, son çalınanlar ve beğendiklerin.
-- **Hesapsız çalışır.** Beğeniler, çalma listeleri, geçmiş ve istatistikler cihazda durur. YouTube Music kitaplığını istersen giriş yaparsın.
-- **Tablet için de yapıldı.** Yan çubuklu, gerçek iki bölmeli bir düzen var; telefon ekranı büyütülmüş gibi durmaz.
+## Neden yaptım?
 
-## Özellikler
+Telefonda, tablette ve bilgisayarda aynı müzik çaları kullanmak istedim: kalabalık olmayan, düzenli bir arayüz, düzgün çalışan bir sıra ve sözler. Önce yalnız Android için yazdım. Sonra masaüstü sürümü, ardından hesap, arkadaşlık ve birlikte dinleme geldi. Hedef, müziği açıp dinlemek dışında hiçbir şeyle uğraşmamak.
 
-### Dinleme
-- Öneriler, filtreler (şarkı, video, albüm, sanatçı, çalma listesi) ve son aramalarla arama.
-- Albüm, sanatçı, çalma listesi ve şarkı sayfalarında çal, karıştır ve radyo düğmeleri.
-- Aralıksız çalma ve önbellek; tekrar dinlemeler ağa hiç dokunmaz.
-- Bitmeyen radyo: sıra bittiğinde benzer şarkılar gelmeye devam eder.
-- Uyku zamanlayıcısı, şarkı içinde işaretler ve çalan şarkının hemen ardına ekleyen “sıradaki olarak çal”.
+## Neler yapabilirsin?
 
-### Şarkı sözleri
-- Şarkıyı satır satır izleyen senkron sözler ve karaoke vurgusu.
-- Bir satıra dokununca oraya atlarsın; zamanlama kayarsa −/+ ile düzeltirsin.
-- Başka alfabelerdeki sözler için çeviri ve Latin harfleriyle yazım.
-- YouTube Music’te senkron söz yoksa LRCLIB’e bakılır.
+- YouTube Music'te gez: öneriler, yazarken sonuç veren arama, albümler, sanatçılar ve çalma listeleri. Hesap açman gerekmez.
+- Sözleri satır satır takip et; satıra dokununca şarkı oraya atlar. Çeviri ve zamanlama ayarı da var.
+- Sırayı sürükleyerek düzenle, bitince benzer şarkılarla devam et.
+- Arkadaş ekle, ne dinlediklerini gör, mesajlaş ve aynı odada ortak sırayla birlikte dinle.
+- Spotify, Deezer, Apple Music, SoundCloud ve Tidal bağlantılarını Akış'ta aç, herkese açık listeleri aktar.
+- Şarkıları indir, internet yokken uygulamanın içinde dinle.
+- Haftanın, ayın ya da yılın dinleme özetini hikâye gibi izle, dinlediklerinle oyun oyna.
+- 10 bantlı ekolayzır ve ses eşitlemeyle sesi kendine göre ayarla.
 
-### Sıra
-- Sürükleyerek sırala, kaydırarak çıkar, çalınanları gör.
-- Her listeden çoklu seçim: sıraya ekle, sıradaki olarak çal, beğen, çalma listesine ekle.
+<details>
+<summary>Tüm özellikler</summary>
 
-### Kitaplık
-- YouTube Music hesabındaki beğenilen şarkılar, çalma listeleri, albümler ve takip ettiğin sanatçılar.
-- Yerel çalma listeleri, sabitlenen albüm, sanatçı ve listeler, uygulama içinde çevrimdışı indirmeler.
-- Listelerini düzenle: sırala, şarkı çıkar, yeniden adlandır, sil.
+- **Kitaplık**: bir ya da birden fazla YouTube Music hesabı bağla; beğendiklerin, listelerin, albümlerin ve takip ettiğin sanatçılar gelir. Hesapsız da kendi listelerini kurabilirsin.
+- **Ses**: hazır ayarlı ekolayzır, bas ve tiz, ses düzeyi eşitleme, sessizliği atlama, sınırlayıcılı ses yükseltme.
+- **Sözler**: karaoke vurgusu, çeviri, Latin harfleriyle okunuş. YouTube Music'te eşzamanlı söz yoksa LRCLIB'e bakılır.
+- **Görselleştirme**: çalma ekranında ses dalgası ve kapağın renginden akan zemin. Android'de tam ekran MilkDrop görselleri de var.
+- **Arkadaşlar**: profiller, mesajlar, gruplar, şarkı ve oda daveti kartları, tepkiler, bildirimler. Birini sessize alabilir ya da engelleyebilirsin.
+- **Beraber dinle**: tek ortak sıra; kimin ne eklediği görünür. Oda sahibi birini çıkarabilir.
+- **Salata**: en çok dört arkadaşın zevkinden ortak bir liste.
+- **Oyunlar**: Bil bakalım, turnuva, düello, seçici, kör sıralama ve tier list.
+- **İstatistikler**: en çok dinlediğin şarkılar, sanatçılar, saatler, türler ve şarkıların dili. Şarkı, liste ve istatistikleri görsel olarak paylaşabilirsin.
+- **Aktarma ve eşitleme**: listelerini YouTube Music ve Spotify ile iki yönlü eşitle, CSV, M3U, XSPF ve JSPF dosyalarından liste al.
+- **Scrobble**: Last.fm ve ListenBrainz; çevrimdışı dinlediklerin sonradan gönderilir.
+- **SponsorBlock** ile videolardaki müzik olmayan bölümleri atla.
+- **Android**: bildirim, kilit ekranı ve kulaklıktan kontrol, Android Auto, yüzen baloncuk.
+- **Tablet**: yatayda solda ya da altta menü, yan yana kapak ve sözler.
+- **Windows ve Linux**: tepsiden kontrol paneli, Discord durumu, arayüz boyutu ayarı.
+- **Temalar**: hazır temalar, kapağın rengine uyan görünüm, kendi renklerinle tema.
+- **Hafif mod**: zayıf telefonlarda efektleri kısar.
+- **Diller**: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Portekizce (Brezilya) ve Rusça.
 
-### Ses
-- Hazır ayarlı 10 bantlı ekolayzer, bas ve tiz ayarı.
-- Ses düzeyi eşitleme: her şarkı benzer düzeyde çalar.
-- Sınırlayıcılı ses yükseltme; kısık kayıtlar ve zayıf hoparlörler için.
-- Sessizliği atlama ve videolardaki müzik dışı bölümleri atlayan SponsorBlock.
-
-### İstatistikler
-- Kendi geçmişinden haftalık, aylık ve yıllık dinleme istatistikleri: en çok dinlenen şarkılar, sanatçılar, saatler ve seriler.
-- Cihazında kalır, hiçbir şey yüklenmez.
-
-### Her yerde
-- Beğenme ve sessize alma düğmeli bildirim, kilit ekranı ve kulaklık kontrolleri.
-- Android Auto: son çalınanlar, hızlı seçimler, beğeniler, çalma listeleri ve sesle arama.
-- Last.fm ve ListenBrainz’e scrobble; çevrimdışı dinlemeler sonra gönderilir.
-- YouTube ve YouTube Music bağlantıları doğrudan uygulamada açılır.
-
-### Arkadaşlar
-- İsteğe bağlı bir Akış Music hesabı; yalnızca arkadaşlık ve çalma listesi yedeği için. Google ile ya da yalnızca kullanıcı adıyla giriş yapılır.
-- Arkadaşlarının şu an ne çaldığını gör, tek dokunuşla tepki ver.
-- Şarkı, albüm ve çalma listelerini notla gönder; yanıtlar gelen kutuna düşer.
-- Profillerde müzik zevklerinizin ne kadar uyuştuğu ve ortak sanatçılar görünür.
-- Kendi çalma listelerin hesabına yedeklenir.
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="33%"><img alt="Arkadaşlar" src="./.github/screenshots/social-3-friends.png"></td>
-      <td width="33%"><img alt="Profil" src="./.github/screenshots/social-5-profile.png"></td>
-      <td width="33%"><img alt="Gelen kutusu" src="./.github/screenshots/social-6-inbox.png"></td>
-    </tr>
-  </table>
-</div>
-
-### Temalar
-- Sekiz renk teması: Varsayılan, Okyanus, Orman, Ametist, Gül, Kehribar, Nord ve Kâğıt.
-- Varsayılan tema sisteme uyar ya da hep koyu veya açık kalır; isteğe bağlı saf siyah modu da var.
-- Uyarlanabilir tema, uygulamayı çalan şarkının kapağına göre renklendirir.
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="33%"><img alt="Okyanus teması" src="./.github/screenshots/theme-ocean.png"></td>
-      <td width="33%"><img alt="Gül teması" src="./.github/screenshots/theme-rose.png"></td>
-      <td width="33%"><img alt="Kâğıt teması" src="./.github/screenshots/theme-paper.png"></td>
-    </tr>
-  </table>
-</div>
-
-## Diğer ekran görüntüleri
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="25%"><img alt="Albüm" src="./.github/screenshots/phone-4-album.png"></td>
-      <td width="25%"><img alt="Sanatçı" src="./.github/screenshots/phone-5-artist.png"></td>
-      <td width="25%"><img alt="Arama" src="./.github/screenshots/phone-3-search-results.png"></td>
-      <td width="25%"><img alt="Şarkı ayrıntıları" src="./.github/screenshots/phone-14-song.png"></td>
-    </tr>
-    <tr>
-      <td colspan="4"><img alt="Tablette ana sayfa" src="./.github/screenshots/tablet-1-home.png"></td>
-    </tr>
-  </table>
-</div>
+</details>
 
 ## Kurulum
 
-1. En son `akis-x.y.z.apk` dosyasını [Sürümler](https://github.com/uzaylikafasi/akis-sound/releases/latest).
-2. Dosyayı aç; Android sorarsa bu kaynaktan kurulumuna izin ver.
-3. Hepsi bu. Akış Music yeni sürümler için bu sayfaya bakar ve kendini güncellemeyi önerir; elle de Ayarlar › Hakkında bölümünden kontrol edebilirsin.
+Bütün dosyalar [son sürümün sayfasında](https://github.com/uzaylikafasi/akis-music/releases/latest).
 
-## Diller
+| Cihaz | İndireceğin dosya | Boyut |
+|---|---|---|
+| Android 7.0 ve üstü | `…-android-universal.apk` | 54 MB |
+| Windows (64 bit) | `…-windows-x64-kurulum.exe` | 217 MB |
+| Windows, kurmadan | `…-windows-x64-tasinabilir.zip` | 215 MB |
+| Debian, Ubuntu, Mint | `…-linux-x64.deb` | 156 MB |
+| Fedora | `…-linux-x64.rpm` | 158 MB |
+| Diğer Linux dağıtımları | `…-linux-x64.AppImage` ya da `.tar.gz` | 223 / 170 MB |
 
-English, Türkçe, Deutsch, Español, Français, Português (Brasil) ve Русский. Ayarlar › Görünüm › Dil bölümünden seçebilir ya da telefonun diline uydurabilirsin.
+### Android
 
-<a id="sss"></a>
+1. APK'yı indirip aç; Android sorarsa bu kaynaktan yüklemeye izin ver.
+2. Yeni sürüm çıkınca Akış haber verir, dosyayı indirir ve Android'in yükleyicisini açar.
 
-## Sık sorulan sorular
+### Windows
 
-**YouTube Music hesabı gerekiyor mu?**
-Hayır. Her şey giriş yapmadan da çalışır. Giriş yapınca kitaplığın, beğenilerin ve çalma listelerin gelir, onları düzenleyebilirsin.
-
-**YouTube Music Premium şart mı?**
-Hayır. Premium varsa ses kalitesi 256 kbps’ye kadar çıkar.
-
-**Şarkı indirebilir miyim?**
-Şarkıları uygulama içinde çevrimdışı dinlemek için kaydedebilirsin. Dosya olarak dışarı aktarılmaz.
-
-**Verilerim nerede?**
-Telefonunda. İstatistikler, geçmiş ve ayarlar cihazından çıkmaz. Akış Music hesabı açarsan arkadaşların, paylaştıkların ve yedeklenen çalma listelerin sunucumuzda tutulur; [gizlilik politikasına](https://akis.uzayliakafasi.com/privacy) bakabilirsin. Hesabı silince hepsi silinir.
-
-**Hangi Android sürümleri destekleniyor?**
-Android 7 ve üzeri. Eski ya da belleği az telefonlarda hafif mod efektleri kısar, uygulama akıcı kalır.
-
-**Uygulamayı 0.4.0’dan önce kullanıyordum. Ne değişiyor?**
-Uygulamanın paket adı değişti, bu yüzden 0.4.0 eskisinin yanına yeni bir uygulama olarak kurulur. Bir kez aç: geçmişin, beğenilerin, işaretlerin, ayarların ve girişin kendiliğinden gelir. Sonra eski uygulamayı ana ekrandaki karttan kaldırabilirsin.
-
-**Güncellemeler nasıl çalışıyor?**
-Uygulama bu sayfadaki son sürüme bakar, APK’yı indirir ve Android’in yükleyicisine verir. Kurulumu sen onaylarsın. Otomatik kontrolü kapatabilirsin.
-
-## Kullanılanlar
-
-| Bölüm | Kullanılan |
-|---|---|
-| Dil | Kotlin |
-| Arayüz | Jetpack Compose, Lucide icons, Inter |
-| Çalma | AndroidX Media3 (ExoPlayer, MediaSession) |
-| YouTube Music | InnerTubeX |
-| Depolama | Room, DataStore |
-| Ağ ve görseller | OkHttp, Ktor, Coil |
-| Şarkı sözleri | YouTube Music, LRCLIB |
+Kurulum dosyasını çalıştır. İstersen `.zip` dosyasını bir klasöre açıp Akış'ı kurmadan kullan.
 
 > [!NOTE]
-> Akış Music bağımsız bir projedir; YouTube veya Google ile bağlantısı yoktur.
+> Akış mağazalarda yok, Windows paketleri de imzalı değil. Bu yüzden Play Protect ya da SmartScreen uyarı gösterebilir. Dosyayı yalnız bu sayfadan indir.
 
-## Geri bildirim
+### Linux
 
-Bir hata mı buldun ya da bir özellik mi istiyorsun? [Konu aç](https://github.com/uzaylikafasi/akis-sound/issues). Ayarlar › Hakkında › Hata günlüğünü kaydet, ekleyebileceğin bir günlük dosyası yazar.
+İndirdiğin klasörde:
+
+```sh
+sudo apt install ./Akis-Music-*-linux-x64.deb   # Debian, Ubuntu, Mint
+sudo dnf install ./Akis-Music-*-linux-x64.rpm   # Fedora
+chmod +x Akis-Music-*.AppImage && ./Akis-Music-*.AppImage
+```
+
+Ses `mpv` ile çalar. AppImage onu içinde taşır, `apt` kendisi kurar.
+
+### Akış Lite
+
+Eski ve zayıf telefonlar için ayrı, 2 MB'lık bir uygulama. Android 6 ve üstünde çalışır, ana uygulamanın yanına kurulur. Arama, çalma, indirme ve kitaplık var; oyunlar, sohbet ve sözler yok. [Akış Lite'ı indir](https://github.com/uzaylikafasi/akis-music/releases?q=lite)
+
+## Nasıl kullanılır?
+
+1. **Ara** sekmesine dokun, şarkının ya da sanatçının adını yaz; sonuçlar yazarken çıkar.
+2. Şarkıya dokun, çalsın. Menüsündeki **Sıradaki olarak çal** ve **Sıraya ekle** ile sırayı kur.
+3. Alttaki çalma çubuğuna dokunup çalma ekranını aç. **Sözler** şarkıyla birlikte ilerler, **Sıra** bölümünde sıradakileri düzenlersin.
+4. **Arkadaşlar** sekmesinden arkadaşını ekle, ona şarkı gönder ya da **Beraber dinle** ile aynı odaya girin.
+
+## Nasıl çalışır?
+
+Arama, albümler ve ses YouTube Music'ten gelir; Akış sesi doğrudan oradan çalar ve cihazdaki önbellekte tutar, aynı şarkıyı yeniden dinlerken ağa daha az gider. Android'de çalmayı Media3, bilgisayarda mpv yapar. Geçmişin ve istatistiklerin cihazında hesaplanır. Akış hesabı isteğe bağlıdır; arkadaşlık, mesajlar ve cihazlar arası eşitleme için ayrı bir sunucu kullanır.
+
+```mermaid
+flowchart LR
+  A[YouTube Music] --> B[Akış uygulaması]
+  C[LRCLIB sözleri] --> B
+  B --> D[Media3 ya da mpv ile çalma]
+  B <--> E["Akış sunucusu (isteğe bağlı hesap)"]
+```
+
+## Kullanılan teknolojiler
+
+| Parça | Ne kullanıldı | Neden |
+|---|---|---|
+| Dil | Kotlin | Android, masaüstü ve sunucuda aynı dil |
+| Arayüz | Jetpack Compose, Compose Multiplatform | Telefon, tablet ve bilgisayar ekranları ortak kodda |
+| Simge ve yazı tipi | Lucide, Inter | Sade ve tutarlı görünüm |
+| Çalma (Android) | AndroidX Media3 | Bildirim, kilit ekranı ve Android Auto kontrolü hazır gelir |
+| Çalma (masaüstü) | mpv | YouTube'un ses adresini doğrudan çalabilir |
+| YouTube Music | InnerTubeX | Arama, katalog ve ses adreslerini çözer |
+| Depolama | Room, DataStore | Geçmiş, listeler ve ayarlar cihazda kalır |
+| Ağ ve görseller | OkHttp, Ktor, Coil | İstekler ve kapak resimleri |
+| Görselleştirici | projectM | MilkDrop görsellerini çizer |
+| Sunucu | Cloudflare Workers, D1 | Ayrı bir sunucu bakımı gerekmez |
+
+## Sık sorulanlar
+
+<details>
+<summary>YouTube Music hesabı ya da Premium gerekiyor mu?</summary>
+
+Hayır. Arama ve çalma giriş yapmadan çalışır. Hesabını bağlarsan kitaplığın gelir.
+
+</details>
+
+<details>
+<summary>İndirdiğim şarkılar nerede?</summary>
+
+Akış'ın içinde. Çevrimdışı dinlemek içindir, dosya olarak dışarı aktarılmaz.
+
+</details>
+
+<details>
+<summary>Verilerim nerede duruyor?</summary>
+
+Dinleme geçmişin ve ayarların cihazında durur. Akış hesabı açarsan profilin, arkadaşların, mesajların ve eşitlediğin listeler sunucumuzda tutulur; paylaşımı açık bırakırsan arkadaşların o an ne çaldığını görür. Hesabı Ayarlar'dan silebilirsin. Ayrıntılar [gizlilik sayfasında](https://akis.uzayliakafasi.com/privacy).
+
+</details>
+
+<details>
+<summary>Telefonum yavaş, ne yapabilirim?</summary>
+
+Ayarlar'dan **Hafif mod**'u aç; belleği 3 GB'tan az telefonlarda kendiliğinden açıktır. Yine ağır gelirse Akış Lite'ı dene.
+
+</details>
+
+<details>
+<summary>Bilgisayarda nasıl güncellerim?</summary>
+
+Yeni sürüm çıkınca Akış haber verir ve indirme sayfasını açar. Yeni paketi eskisinin üstüne kur.
+
+</details>
+
+## Katkı ve geri bildirim
+
+Hata bulursan ya da bir isteğin varsa [konu aç](https://github.com/uzaylikafasi/akis-music/issues). Telefon modelini, Akış sürümünü ve ne yaptığında olduğunu yaz. **Ayarlar › Hakkında › Hata günlüğünü kaydet** ile oluşan dosyayı eklersen sebebi bulmak kolaylaşır; dosyaya göz atmadan herkese açık paylaşma.
+
+Sürümlerde nelerin değiştiği [sürüm sayfalarında](https://github.com/uzaylikafasi/akis-music/releases).
+
+## Teşekkür
+
+[InnerTubeX](https://github.com/MetrolistGroup), [Sonora](https://github.com/sonorahq/sonora), [projectM](https://github.com/projectM-visualizer/projectm), [mpv](https://mpv.io), [LRCLIB](https://lrclib.net), [Lucide](https://lucide.dev) ve [Inter](https://rsms.me/inter/).
