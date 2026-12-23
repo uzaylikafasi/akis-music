@@ -104,7 +104,17 @@ Kurulum dosyasını çalıştır. İstersen `.zip` dosyasını bir klasöre aç�
 
 ### Linux
 
-İndirdiğin klasörde:
+Debian, Ubuntu ve Mint'te Akış'ın deposunu bir kez ekle; sonraki sürümler sistem güncellemeleriyle gelir:
+
+```sh
+adres=https://github.com/uzaylikafasi/akis-music/releases/latest/download
+sudo install -d -m 0755 /etc/apt/keyrings
+sudo curl -fsSL -o /etc/apt/keyrings/akis-music.gpg $adres/akis-music.gpg
+echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/akis-music.gpg] $adres /" | sudo tee /etc/apt/sources.list.d/akis-music.list
+sudo apt update && sudo apt install akis-sound
+```
+
+Depo eklemek istemezsen ya da başka bir dağıtım kullanıyorsan dosyayı indir, indirdiğin klasörde çalıştır:
 
 ```sh
 sudo apt install ./Akis-Music-*-linux-x64.deb   # Debian, Ubuntu, Mint
@@ -185,7 +195,7 @@ Ayarlar'dan **Hafif mod**'u aç; belleği 3 GB'tan az telefonlarda kendiliğinde
 <details>
 <summary>Bilgisayarda nasıl güncellerim?</summary>
 
-Yeni sürüm çıkınca Akış haber verir ve indirme sayfasını açar. Yeni paketi eskisinin üstüne kur.
+Yeni sürüm çıkınca Akış haber verir ve indirme sayfasını açar. Yeni paketi eskisinin üstüne kur. Linux'ta apt deposunu eklediysen `sudo apt update && sudo apt upgrade` yeter.
 
 </details>
 
