@@ -101,6 +101,18 @@ Telefonda, tablette ve bilgisayarda aynı müzik çaları kullanmak istedim: kal
   </tr>
 </table>
 
+### MilkDrop
+
+Çalma ekranının ⋯ menüsünden **Görselleştirici**'yi aç, görseller bütün ekranı kaplasın. Çift dokununca sonrakine geçer. Şimdilik yalnız Android'de.
+
+<table>
+  <tr>
+    <td width="33%"><img alt="Göl üstünde hareket eden kuzey ışıkları" src=".github/milkdrop/aurora.webp"></td>
+    <td width="33%"><img alt="Dönen mor neon desen" src=".github/milkdrop/sacred.webp"></td>
+    <td width="33%"><img alt="Yıldız biçiminde akan metalik desen" src=".github/milkdrop/chrome.webp"></td>
+  </tr>
+</table>
+
 ### Büyük ekranda
 
 Tablette ve bilgisayarda yan menülü, iki bölmeli bir düzen açılır. Bilgisayarda tepsiden kontrol, medya tuşları ve Discord durumu da var.
