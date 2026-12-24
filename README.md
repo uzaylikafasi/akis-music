@@ -81,20 +81,41 @@ Telefonda, tablette ve bilgisayarda aynı müzik çaları kullanmak istedim: kal
   </tr>
 </table>
 
-### Kendine göre yap
+### Ne dinlediğini gör
 
-- Hazır temalardan birini seç, kapağın rengine uydur ya da kendi renklerini ver.
-- Haftanın, ayın ya da yılın dinleme özetini hikâye gibi izle, görsel olarak paylaş.
+- En çok dinlediğin şarkılar, sanatçılar, saatler ve türler tek ekranda.
+- **Dinleme serisi** üst üste kaç gün müzik dinlediğini sayar; takvimi ve en uzun serin de orada.
+- Haftanın, ayın ya da yılın özetini hikâye gibi izle, sonunda görsel olarak paylaş.
 
 <table>
   <tr>
     <td width="25%"><img alt="İstatistikler" src=".github/screenshots/istatistik.png"></td>
+    <td width="25%"><img alt="Dinleme serisi" src=".github/screenshots/seri.png"></td>
+    <td width="25%"><img alt="Aylık özet" src=".github/screenshots/ozet-sarkilar.png"></td>
+    <td width="25%"><img alt="Paylaşılan özet kartı" src=".github/screenshots/ozet-kapanis.png"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>İstatistikler</sub></td>
+    <td align="center"><sub>Dinleme serisi</sub></td>
+    <td align="center"><sub>Aylık özet</sub></td>
+    <td align="center"><sub>Paylaşılan özet kartı</sub></td>
+  </tr>
+</table>
+
+### Kendine göre yap
+
+- Hazır temalardan birini seç, kapağın rengine uydur ya da kendi renklerini ver.
+- Android ana ekranına oynatıcı, dinleme serisi ya da kısayol widget'ı koy. Bilgisayarda küçük bir pencere de var.
+
+<table>
+  <tr>
+    <td width="25%"><img alt="Ana sayfa, koyu tema" src=".github/screenshots/ana-sayfa.png"></td>
     <td width="25%"><img alt="Okyanus" src=".github/screenshots/tema-okyanus.png"></td>
     <td width="25%"><img alt="Gül" src=".github/screenshots/tema-gul.png"></td>
     <td width="25%"><img alt="Kum" src=".github/screenshots/tema-kum.png"></td>
   </tr>
   <tr>
-    <td align="center"><sub>İstatistikler</sub></td>
+    <td align="center"><sub>Koyu</sub></td>
     <td align="center"><sub>Okyanus</sub></td>
     <td align="center"><sub>Gül</sub></td>
     <td align="center"><sub>Kum</sub></td>
@@ -103,7 +124,7 @@ Telefonda, tablette ve bilgisayarda aynı müzik çaları kullanmak istedim: kal
 
 ### MilkDrop
 
-Çalma ekranının ⋯ menüsünden **Görselleştirici**'yi aç, görseller bütün ekranı kaplasın. Çift dokununca sonrakine geçer. Şimdilik yalnız Android'de.
+Görseller müzikle birlikte bütün ekranda hareket eder, çift dokununca sonrakine geçer. Yalnız Android'de ve deneme özelliği olduğu için kapalı gelir: önce **Ayarlar › Deneme özellikleri**'nden aç, sonra çalma ekranının ⋯ menüsünden **Görselleştirici**'ye dokun.
 
 <table>
   <tr>
@@ -125,19 +146,19 @@ Tablette ve bilgisayarda yan menülü, iki bölmeli bir düzen açılır. Bilgis
 - **Kitaplık**: bir ya da birden fazla YouTube Music hesabı bağla; beğendiklerin, listelerin, albümlerin ve takip ettiğin sanatçılar gelir. Hesapsız da kendi listelerini kurabilirsin.
 - **Ses**: hazır ayarlı ekolayzır, bas ve tiz, ses düzeyi eşitleme, sessizliği atlama, sınırlayıcılı ses yükseltme.
 - **Sözler**: karaoke vurgusu, çeviri, Latin harfleriyle okunuş. YouTube Music'te eşzamanlı söz yoksa LRCLIB'e bakılır.
-- **Görselleştirme**: çalma ekranında ses dalgası ve kapağın renginden akan zemin. Android'de tam ekran MilkDrop görselleri de var.
+- **Görselleştirme**: çalma ekranında ses dalgası, kapağın renginden akan zemin ve kapağın çevresinde sesle uzayan çubuklarıyla Pulsar. Android'de tam ekran MilkDrop görselleri de açılabilir.
 - **Arkadaşlar**: profiller, mesajlar, gruplar, şarkı ve oda daveti kartları, tepkiler, bildirimler. Birini sessize alabilir ya da engelleyebilirsin.
 - **Beraber dinle**: tek ortak sıra; kimin ne eklediği görünür. Oda sahibi birini çıkarabilir.
 - **Salata**: en çok dört arkadaşın zevkinden ortak bir liste.
 - **Oyunlar**: Bil bakalım, turnuva, düello, seçici, kör sıralama ve tier list.
-- **İstatistikler**: en çok dinlediğin şarkılar, sanatçılar, saatler, türler ve şarkıların dili. Şarkı, liste ve istatistikleri görsel olarak paylaşabilirsin.
+- **İstatistikler**: en çok dinlediğin şarkılar, sanatçılar, saatler, türler ve şarkıların dili; dinleme serisi ve gün gün özet. Şarkı, liste ve istatistikleri görsel olarak paylaşabilirsin.
 - **Spotify'dan geçiş**: Spotify'ın kendi giriş sayfasından bağlan, istediğin listeleri işaretle. Liste hemen açılır, şarkılar arka planda eşleştirilir.
 - **Aktarma ve eşitleme**: listelerini YouTube Music ve Spotify ile iki yönlü eşitle, CSV, M3U, XSPF ve JSPF dosyalarından liste al.
 - **Scrobble**: Last.fm ve ListenBrainz; çevrimdışı dinlediklerin sonradan gönderilir.
 - **SponsorBlock** ile videolardaki müzik olmayan bölümleri atla.
-- **Android**: bildirim, kilit ekranı ve kulaklıktan kontrol, Android Auto, yüzen baloncuk.
+- **Android**: bildirim, kilit ekranı ve kulaklıktan kontrol, ana ekran widget'ları, Android Auto, yüzen baloncuk.
 - **Tablet**: yatayda solda ya da altta menü, yan yana kapak ve sözler.
-- **Windows ve Linux**: tepsiden kontrol paneli, Discord durumu, arayüz boyutu ayarı.
+- **Windows ve Linux**: tepsiden kontrol paneli, küçük pencere, sağ tık menüsünde kısayollar, Discord durumu, arayüz boyutu ayarı.
 - **Temalar**: hazır temalar, kapağın rengine uyan görünüm, kendi renklerinle tema.
 - **Hafif mod**: zayıf telefonlarda efektleri kısar.
 - **Diller**: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Portekizce (Brezilya) ve Rusça.
@@ -150,12 +171,12 @@ Bütün dosyalar [son sürümün sayfasında](https://github.com/uzaylikafasi/ak
 
 | Cihaz | İndireceğin dosya | Boyut |
 |---|---|---|
-| Android 7.0 ve üstü | `…-android-universal.apk` | 54 MB |
+| Android 7.0 ve üstü | `…-android-universal.apk` | 55 MB |
 | Windows (64 bit) | `…-windows-x64-kurulum.exe` | 217 MB |
 | Windows, kurmadan | `…-windows-x64-tasinabilir.zip` | 215 MB |
-| Debian, Ubuntu, Mint | `…-linux-x64.deb` | 156 MB |
-| Fedora | `…-linux-x64.rpm` | 158 MB |
-| Diğer Linux dağıtımları | `…-linux-x64.AppImage` ya da `.tar.gz` | 223 / 170 MB |
+| Debian, Ubuntu, Mint | `…-linux-x64.deb` | 158 MB |
+| Fedora | `…-linux-x64.rpm` | 161 MB |
+| Diğer Linux dağıtımları | `…-linux-x64.AppImage` ya da `.tar.gz` | 225 / 173 MB |
 
 ### Android
 
@@ -291,14 +312,14 @@ flowchart LR
 
 Hata bulursan ya da bir isteğin varsa [konu aç](https://github.com/uzaylikafasi/akis-music/issues). Telefon modelini, Akış sürümünü ve ne yaptığında olduğunu yaz. **Ayarlar › Hakkında › Hata günlüğünü kaydet** ile oluşan dosyayı eklersen sebebi bulmak kolaylaşır; dosyaya göz atmadan herkese açık paylaşma.
 
-Sürümlerde nelerin değiştiği [sürüm sayfalarında](https://github.com/uzaylikafasi/akis-music/releases).
+Sürümlerde nelerin değiştiği [CHANGELOG](CHANGELOG.md) dosyasında ve [sürüm sayfalarında](https://github.com/uzaylikafasi/akis-music/releases).
 
 ## Geliştirenler
 
 - [Ömer Kaan Erdemli](https://github.com/uzaylikafasi)
 - [Samet Öztürk](https://github.com/TremuSamet)
 - Tarık Geyik
-- Mustafa Kaan Akış
+- [Mustafa Kaan Akış](https://github.com/akisbey)
 
 ## Teşekkür
 
