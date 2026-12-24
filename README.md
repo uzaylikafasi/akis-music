@@ -55,8 +55,6 @@ Telefonda, tablette ve bilgisayarda aynı müzik çaları kullanmak istedim: kal
 
 ### Spotify'dan geç
 
-> **Çok yakında:** Spotify hesabıyla giriş 0.8.0.1 sürümüyle gelecek.
-
 - Spotify hesabına giriş yap; çalma listelerini, beğendiklerini ve albümlerini işaretle, Akış'a gelsin.
 - Liste hemen açılır, şarkılar arka planda eşleştirilir. Beklemeden dinlemeye başlarsın.
 - Deezer, Apple Music, SoundCloud ve Tidal bağlantıları da Akış'ta açılır.

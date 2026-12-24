@@ -1,6 +1,32 @@
 # Sürüm notları
 
-0.7.0 ve sonrası [Sürümler](https://github.com/uzaylikafasi/akis-music/releases) sayfasında.
+0.7.0 ile 0.8.0 arasındaki sürümlerin notları [Sürümler](https://github.com/uzaylikafasi/akis-music/releases) sayfasında.
+
+## [0.8.1] - 2026-12-24
+### Yenilikler
+- Spotify'dan geçiş: Spotify'ın kendi sayfasında giriş yap, listelerini, beğendiklerini ve kayıtlı albümlerini Akış'a getir. Şarkılar arka planda eşleştirilir. Akış yalnız okur, şifreni görmez; oturum yalnız cihazında durur. Bu yol resmî değildir ve çalışmaz hale gelebilir. Spotify böyle yolları kullanan hesapları kısıtlayabilir. Diğer yollar duruyor.
+- Şarkı ve oynatıcı menüsü yenilendi: sık kullanılan düğmeler en üstte. Ayarlar üç grupta. Bilgisayarda sağ tık menüsünün kısayolları var.
+- Ana sayfa sadeleşti. Akış'ı önceden kullanıyorsan ve ana sayfa düzenini hiç kaydetmediysen sende de kısalır; öteki bölümler "Ana sayfayı düzenle"den açılır. Kaydettiğin düzen değişmez.
+- Yeni görselleştirici Pulsar: ortada şarkının kapağı, çevresinde sesle uzayan çubuklar. Ayarlar > Görünüm > Biçim'den seçilir.
+- MilkDrop görselleştirici (Android) kapalı geliyor, eskiden açmış olanda da bir kez kapanır. Ayarlar > Deneme özellikleri'nden açılır.
+- Dinleme serisi: üst üste kaç gün müzik dinlediğin, takvimin ve en uzun serin. Android'de istersen akşam hatırlatır; kapalı gelir.
+- Android ana ekranına üç widget: oynatıcı, dinleme serisi ve kısayollar. Bilgisayarda tepsi menüsünden ya da ayarlardan açılan küçük pencere.
+- Haftalık, aylık ve yıllık özet yeniden tasarlandı: gün gün dinleme, en çok dinlediğin saat, yeni keşiflerin ve en uzun serin de var.
+- Kurtarma kodu: şifreni değiştirince ya da sıfırlayınca 12 kelimen de yenilenir ve hemen gösterilir; eskiler geçmez, yenilerini kaydet.
+- Oyunlarda yarım kalan oyun kaybolmuyor, Devam kartında duruyor.
+- Ciddi hatası çıkan bir sürüm bundan sonra güncellemeye çağrılabilecek. Şu an hiçbir sürüm için açık değil.
+
+### Düzeltmeler
+- Bilgisayarda şarkılar çok daha hızlı iniyor.
+- "Göz at", tür, albüm ve sanatçı sayfaları YouTube oturumu kabul edilmeyince boş kalmıyor.
+- "Son çalınanlar"da bütün kapaklar kare, yazılar aynı hizada.
+- Android: çalma ekranı açıkken bildirim paneli indirilince arkadaki hareketler duruyor.
+- Arka plan rengi kapakta en çok yer kaplayan renkten geliyor; küçük canlı bir yazı ekranı boyamıyor.
+- Android: sayfalar arasında geçerken ve kaydırırken daha az takılıyor.
+- Android: "Cihazdaki müzikler"de şarkı seçince çıkan çubuk durum çubuğunun altında kalmıyor.
+- Android: Yenilikler sayfasında "Bitti" düğmesi gezinme tuşlarının altında kalmıyor.
+- Linux: `.deb` paketi Pardus ve Debian 12'de de kuruluyor, `libjpeg8` istemiyor.
+- Bilgisayarda tepsi panelindeki kapağa ya da şarkı adına tıklayınca pencere açılıyor.
 
 ## [0.6.0] - 2026-12-14
 ### Eklenenler
