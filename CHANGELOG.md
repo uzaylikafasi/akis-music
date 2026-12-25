@@ -2,6 +2,37 @@
 
 0.7.0 ile 0.8.0 arasındaki sürümlerin notları [Sürümler](https://github.com/uzaylikafasi/akis-music/releases) sayfasında.
 
+## [0.8.2] - 2026-12-25
+**Önemli:** 0.8.2'yi kurduktan sonra 0.8.1'e dönülemez.
+
+### Yenilikler
+- Profilini özelleştir: afişe kendi görselini, düz bir rengi ya da çalan şarkının kapağını koy, sevdiğin şarkıları sabitle. Profil sayfası yenilendi.
+- Sohbette bir mesaja uzun bas (bilgisayarda sağ tık): yanıtla, emojiyle tepki ver, kopyala ya da kendi mesajını herkesten sil.
+- Özet hikâyesi o dönem en çok dinlediğin şarkılardan bölümler çalar; üstteki düğmeyle susar. Ay bitince özetin hazır olduğunu haber verir.
+- MilkDrop bilgisayarda da var (Windows ve Linux). Kapalı gelir; Ayarlar > Deneme özellikleri'nden açılır.
+- Rozetler: gece dinleyicisi, 30 gün üst üste, 1000 şarkı ve ötekiler. Yalnız sen görürsün.
+- Hisse göre liste: Mutlu, Tempolu, Sakin ya da Hüzünlü seç, kendi şarkılarından liste çıksın. Kapalı gelir; Ayarlar > Çalma'dan açılır.
+- Podcast'ler Kitaplık'ta: takip et, bölüm kaydet, kaldığın yerden sürdür. YouTube Music ve Spotify'daki podcast'lerini getirebilirsin; yalnız Spotify'da olanlar bulunamaz.
+- SoundCloud'dan aktarma: hesabını bağla ya da profil bağlantısı yapıştır, listelerini ve beğenilerini seçip getir.
+- Müzik uygulamasının ve iTunes'un dışa aktardığı liste dosyaları (XML, TXT) içe aktarılıyor.
+- Bilgisayarda arkadaşına tıklayınca küçük profil kartı açılır; oradan yazabilir ya da birlikte dinleyebilirsin.
+- Android: hızlı ekranlı telefonlar için Ayarlar > Görünüm'de "Yüksek yenileme hızı". Kapalı gelir, biraz daha pil harcayabilir.
+- Akıllı saat: söz satırına dokununca şarkı oraya gider; saatin kendi müziğinde karıştırma ve tekrar, beş yeni dil.
+- Linux: AppImage uygulama menüsüne eklenir, görev çubuğunda simgesi görünür.
+- "Listeye ekle"de birden çok şarkıyla yeni liste açılabiliyor; cihazındaki şarkıların YouTube Music listelerine neden eklenemediği yazıyor.
+
+### Düzeltmeler
+- Sanatçı sayfasından şarkı açınca uygulamanın kapanmasına yol açan hata düzeltildi.
+- Şarkı sözlerini izlemek telefonu daha az yoruyor: yalnız söylenen satır çiziliyor.
+- Pil: ekran kapalıyken görselleştirici, ses ölçümü, ana ekran aracı ve saniye sayan sayfalar duruyor; hesap listeleri daha seyrek eşitleniyor. Hareketli baloncuk daha az iş yapıyor.
+- Müzik duraklamışken tam ekran oynatıcı ekranı açık tutmuyor.
+- YouTube oturumun kapanınca Favoriler, listeler, albümler ve sanatçılar bunu söylüyor, "Yeniden giriş yap" düğmesi çıkıyor. Eskiden yalnız "HTTP 401" yazıyordu.
+- Sanatçı sayfasında "Tümünü göster" sanatçının bütün şarkılarını açıyor. Yarıda kalan liste yeniden denenebiliyor.
+- Beğenilen şarkılar ve MilkDrop'un hazır görüntüleri telefona daha az yük bindiriyor.
+- Birden çok arkadaşa şarkı gönderirken birine ulaşılamazsa ötekilere yine gidiyor.
+- Oyunlar: Windows'ta son adım kaybolmuyor; Android'de telefondaki şarkıların bölümü internetsiz de çalıyor.
+- Android: ekran dönünce saat ve pil simgeleri okunur kalıyor. Spotify giriş sayfası kapanırsa nedeni yazıyor ve yeniden denenebiliyor.
+
 ## [0.8.1] - 2026-12-24
 ### Yenilikler
 - Spotify'dan geçiş: Spotify'ın kendi sayfasında giriş yap, listelerini, beğendiklerini ve kayıtlı albümlerini Akış'a getir. Şarkılar arka planda eşleştirilir. Akış yalnız okur, şifreni görmez; oturum yalnız cihazında durur. Bu yol resmî değildir ve çalışmaz hale gelebilir. Spotify böyle yolları kullanan hesapları kısıtlayabilir. Diğer yollar duruyor.
