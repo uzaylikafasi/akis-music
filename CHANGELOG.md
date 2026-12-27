@@ -2,6 +2,32 @@
 
 0.7.0 ile 0.8.0 arasındaki sürümlerin notları [Sürümler](https://github.com/uzaylikafasi/akis-music/releases) sayfasında.
 
+## [0.8.3] - 2026-12-27
+**Önemli:** 0.8.3'ü kurduktan sonra 0.8.2'ye dönülemez.
+
+### Yenilikler
+- İstatistikler Akış hesabınla bütün cihazlarda aynı olabilir (Ayarlar'da Eşitleme > İstatistikler, kapalı gelir). Takip ettiğin podcast'ler ve kayıtlı albüm, liste ve sanatçılar da eşitlenir.
+- Çalar çubuğunda müzikle oynayan dalga. Ayarlar > Görünüm'den biçimi değişir ya da kapanır.
+- "Kapağı değiştir": şarkı, albüm, liste ve sanatçıya kendi resmini koy.
+- Büyük çalarda plak görünümü, çift dokunuşla beğeni, kalan süre ve sıranın bitiş saati.
+- Podcast'i adıyla arayarak ya da RSS adresiyle ekle.
+- Şarkı sayfasında "Şarkı hakkında": Vikipedi'den bilgi.
+- Cihazdaki şarkıları topluca listeye ekle ve listeden listeye taşı.
+- Birlikte dinlemede oda sahibi şarkı eklemeyi kendine ayırabilir.
+- Deneme özellikleri: telefonda titreşimli hızlı menü, bilgisayarda "Aygıt görünümü", süslemeler.
+- İlk kurulum iki adıma indi.
+
+### Düzeltmeler
+- Android 12 ve altında canlı bağlantının uygulamayı kapatabilmesi düzeltildi.
+- Android: büyük çalarda geri tuşu önce sırayı ya da sözleri, sonra çaları kapatıyor.
+- "Dinlediğin türler" artık her türe aynı yüzdeyi vermiyor, ülke adları tür sayılmıyor.
+- Bot denetimi olunca yedek yoldan çalıyor, yarım kalan indirme yeniden alınıyor.
+- Pil kullanımı azaldı.
+- Yazı yazarken mesaj satırı klavyenin üstünde kalıyor.
+
+### Çökme raporu
+Android'de uygulama çökerse sonraki açılışta kısa bir rapor gönderilir: sürüm, telefon modeli, Android sürümü, hatanın koddaki yeri, kapanma nedeni, çaların durumu ve günlüğün süzülmüş son kısmı (yalnız sayılar ve sabit sözcükler). Şarkı adları, hesabın, mesajların ve adresler gönderilmez. Ayarlar > Hakkında > "Çökme raporu gönder" ile kapatılır.
+
 ## [0.8.2] - 2026-12-25
 **Önemli:** 0.8.2'yi kurduktan sonra 0.8.1'e dönülemez.
 
