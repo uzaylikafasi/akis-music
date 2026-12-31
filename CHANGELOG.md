@@ -2,6 +2,37 @@
 
 0.7.0 ile 0.8.0 arasındaki sürümlerin notları [Sürümler](https://github.com/uzaylikafasi/akis-music/releases) sayfasında.
 
+## [0.8.4] - 2026-12-31
+
+### Yenilikler
+- Aygıt düğmesi oynatıcıda: aynı Akış hesabındaki telefon ve bilgisayarda çalanı gör, oradan yönet.
+- Android: Ara ve Kitaplık'ta müzik kaynağını seç. Spotify kaynağında şarkılar Spotify'ın kendi oynatıcısıyla çalar (Spotify Premium gerekir; yeni, az denendi).
+- Windows kurulumu ve .deb: "Güncelle" yeni sürümü kendisi kurup uygulamayı yeniden açar (bundan sonraki güncellemelerde).
+- Ayarlar > Hakkında > "Fikir / hata bildir": yazdığın bize ulaşır; gidecek her şey önce gösterilir.
+- Yeni dil: Arapça, sağdan sola düzenle.
+- Eklentiler: aygıtlar, oyunlar, ses dalgası, söz çevirisi, süslemeler ve ötekiler tek sayfada. İstediğini ekler, istemediğini kaldırırsın.
+- Yeni görünüm düz çizgilerle kuruluyor; hap biçimli düğmeler ve iri yuvarlak kartlar kalktı.
+- İzle eklentisi (Android): videosu olan şarkının görüntüsü şarkıyla birlikte akar.
+- Dosyadan aktarma: birden çok CSV ya da bir ZIP tek seferde seçilir, hepsi arka planda aktarılır.
+- Tek elle kullanım (telefon): sağ ya da sol el; geri, arama ve oynatıcı tuşları başparmağın altında, hep aynı yerde.
+- Öneriler yenilendi: radyoda aynı sanatçı art arda gelmez, yakın sanatçılar araya girer, atladıkların geri çekilir. Benzer sanatçıların ListenBrainz'e sorulması Ayarlar > Çalma'dan kapatılır.
+- Ayarlar'da Saat bölümü (Android): saatin bağlı olup olmadığını ve saat uygulamasının nasıl kurulacağını gösterir.
+- "Listeden çıkar": şarkı yalnız o listeden çıkar, indirilen dosya kalır, "Geri al" yerine koyar.
+- İlk kurulum yenilendi: YouTube Music, Spotify ya da sıfırdan başla, istediğin eklentileri seç, parmak hareketlerini gör. Birkaç sanatçı seçince ana sayfan dolu açılır.
+- Podcast, İndirilenler, Sıra, İstatistikler, Sanatçı sayfaları ve telefondaki menü yenilendi.
+- Özet hikâyesi baştan çizildi: ayın türleri, günün saatleri, ilk beşin geri sayımı ve dinleyici tipin.
+- Aygıt görünümü (Eklentiler) telefona geldi; gramofon, radyo, teyp ve müzik kutusu gerçeği gibi görünür ve kendi tuşlarıyla çalışır.
+- Dinleme geçmişinden şarkı silinebilir; "Geri al" yerine koyar.
+- Eşitleme ve Bağlı servisler sayfaları sadeleşti.
+- MilkDrop görselleştiricisi telefonda artık bir eklenti: ekleyince iner (43 MB), uygulama yaklaşık 45 MB küçüldü. Bilgisayarda internetten çalan şarkıya da canlı tepki veriyor.
+
+### Düzeltmeler
+- "Şimdi eşitle" hesabı da eşitler. Bilgisayarda kaydırma çubuğu tutulup sürüklenir.
+- Büyük listeler ve uzun beğenilenler Akış hesabına eksiksiz gider, çevrimdışına eksiksiz iner.
+- Hesap değişince önceki hesabın kitaplığı, geçmişi ve sohbetleri görünmez.
+- Geri tuşu sanatçı ve ayar sayfalarında bir önceki sayfayı atlamaz.
+- Bilgisayar: uykuda geçen süre dinleme sayılmaz; Windows'ta basılı tutulan ortam tuşu şarkıları art arda atlamaz.
+
 ## [0.8.3] - 2026-12-27
 **Önemli:** 0.8.3'ü kurduktan sonra 0.8.2'ye dönülemez.
 

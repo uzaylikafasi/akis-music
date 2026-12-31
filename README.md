@@ -19,7 +19,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/v/release/uzaylikafasi/akis-music?color=111111&label=s%C3%BCr%C3%BCm" alt="Son sürüm">
   <img src="https://img.shields.io/github/downloads/uzaylikafasi/akis-music/total?color=111111&label=indirme" alt="Toplam indirme">
-  <img src="https://img.shields.io/badge/dil-7-111111" alt="7 dil">
+  <img src="https://img.shields.io/badge/dil-8-111111" alt="8 dil">
 </p>
 
 <p align="center"><a href="#neler-yapabilirsin">Özellikler</a> · <a href="#kurulum">Kurulum</a> · <a href="#nasıl-kullanılır">Kullanım</a> · <a href="#sık-sorulanlar">Sık sorulanlar</a> · <a href="https://github.com/uzaylikafasi/akis-music/releases">Sürüm notları</a> · <a href="https://github.com/uzaylikafasi/akis-music/issues">Hata bildir</a></p>
@@ -35,6 +35,8 @@ Telefonda, tablette ve bilgisayarda aynı müzik çaları kullanmak istedim: kal
 - YouTube Music'te gez; arama sen yazarken sonuç verir. Hesap açman gerekmez.
 - Sözleri satır satır takip et, satıra dokununca şarkı oraya atlar. Çeviri ve zamanlama ayarı da var.
 - Sırayı sürükleyerek düzenle, bitince benzer şarkılarla devam et.
+- Aynı Akış hesabındaki telefon ve bilgisayarda çalanı oynatıcıdaki aygıt düğmesinden gör ve yönet.
+- Android'de Ara ve Kitaplık'ta müzik kaynağını seç; Spotify kaynağı Premium ister (yeni, az denendi).
 - Şarkıları indir, internet yokken uygulamanın içinde dinle.
 - 10 bantlı ekolayzır ve ses eşitlemeyle sesi kendine göre ayarla.
 
@@ -122,9 +124,11 @@ Telefonda, tablette ve bilgisayarda aynı müzik çaları kullanmak istedim: kal
   </tr>
 </table>
 
-### MilkDrop
+### Eklentiler
 
-Görseller müzikle birlikte bütün ekranda hareket eder, çift dokununca sonrakine geçer. Yalnız Android'de ve deneme özelliği olduğu için kapalı gelir: önce **Ayarlar › Deneme özellikleri**'nden aç, sonra çalma ekranının ⋯ menüsünden **Görselleştirici**'ye dokun.
+İstediğini **Ayarlar › Eklentiler**'den ekle, istemediğini kaldır; eklemediğin şey ekranda yer tutmaz. Gramofon, radyo, teyp ve müzik kutusu görünümü, oyunlar, söz çevirisi, ses dalgası, süslemeler ve Android'de videosu olan şarkıyı izleme burada.
+
+**MilkDrop** de bir eklenti: görseller müzikle birlikte bütün ekranda hareket eder. Telefonda ekleyince iner (43 MB), sonra oynatıcı menüsünden **Görselleştirici**'ye dokun.
 
 <table>
   <tr>
@@ -146,7 +150,7 @@ Tablette ve bilgisayarda yan menülü, iki bölmeli bir düzen açılır. Bilgis
 - **Kitaplık**: bir ya da birden fazla YouTube Music hesabı bağla; beğendiklerin, listelerin, albümlerin ve takip ettiğin sanatçılar gelir. Hesapsız da kendi listelerini kurabilirsin.
 - **Ses**: hazır ayarlı ekolayzır, bas ve tiz, ses düzeyi eşitleme, sessizliği atlama, sınırlayıcılı ses yükseltme.
 - **Sözler**: karaoke vurgusu, çeviri, Latin harfleriyle okunuş. YouTube Music'te eşzamanlı söz yoksa LRCLIB'e bakılır.
-- **Görselleştirme**: çalma ekranında ses dalgası, kapağın renginden akan zemin ve kapağın çevresinde sesle uzayan çubuklarıyla Pulsar. Android'de tam ekran MilkDrop görselleri de açılabilir.
+- **Görselleştirme**: kapağın renginden akan zemin, ses dalgası ve MilkDrop eklentileri.
 - **Arkadaşlar**: profiller, mesajlar, gruplar, şarkı ve oda daveti kartları, tepkiler, bildirimler. Birini sessize alabilir ya da engelleyebilirsin.
 - **Beraber dinle**: tek ortak sıra; kimin ne eklediği görünür. Oda sahibi birini çıkarabilir.
 - **Salata**: en çok dört arkadaşın zevkinden ortak bir liste.
@@ -161,7 +165,7 @@ Tablette ve bilgisayarda yan menülü, iki bölmeli bir düzen açılır. Bilgis
 - **Windows ve Linux**: tepsiden kontrol paneli, küçük pencere, sağ tık menüsünde kısayollar, Discord durumu, arayüz boyutu ayarı.
 - **Temalar**: hazır temalar, kapağın rengine uyan görünüm, kendi renklerinle tema.
 - **Hafif mod**: zayıf telefonlarda efektleri kısar.
-- **Diller**: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Portekizce (Brezilya) ve Rusça.
+- **Diller**: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Portekizce (Brezilya), Rusça ve Arapça.
 
 </details>
 
@@ -171,12 +175,12 @@ Bütün dosyalar [son sürümün sayfasında](https://github.com/uzaylikafasi/ak
 
 | Cihaz | İndireceğin dosya | Boyut |
 |---|---|---|
-| Android 7.0 ve üstü | `…-android-universal.apk` | 55 MB |
-| Windows (64 bit) | `…-windows-x64-kurulum.exe` | 217 MB |
-| Windows, kurmadan | `…-windows-x64-tasinabilir.zip` | 215 MB |
-| Debian, Ubuntu, Mint | `…-linux-x64.deb` | 158 MB |
-| Fedora | `…-linux-x64.rpm` | 161 MB |
-| Diğer Linux dağıtımları | `…-linux-x64.AppImage` ya da `.tar.gz` | 225 / 173 MB |
+| Android 7.0 ve üstü | `…-android-universal.apk` | 45 MB |
+| Windows (64 bit) | `…-windows-x64-kurulum.exe` | 257 MB |
+| Windows, kurmadan | `…-windows-x64-tasinabilir.zip` | 255 MB |
+| Debian, Ubuntu, Mint | `…-linux-x64.deb` | 199 MB |
+| Fedora | `…-linux-x64.rpm` | 202 MB |
+| Diğer Linux dağıtımları | `…-linux-x64.AppImage` ya da `.tar.gz` | 265 / 213 MB |
 
 ### Android
 
@@ -269,7 +273,7 @@ Ayarlar'dan **Hafif mod**'u aç; belleği 3 GB'tan az telefonlarda kendiliğinde
 <details>
 <summary>Bilgisayarda nasıl güncellerim?</summary>
 
-Yeni sürüm çıkınca Akış haber verir ve indirme sayfasını açar. Yeni paketi eskisinin üstüne kur. Linux'ta apt deposunu eklediysen `sudo apt update && sudo apt upgrade` yeter.
+Yeni sürüm çıkınca Akış haber verir. Windows kurulumunda ve `.deb`'de "Güncelle" yeni sürümü kendisi kurup uygulamayı yeniden açar (0.8.4'ten sonraki güncellemelerde); öbür paketlerde yeni dosyayı eskisinin üstüne kur. Linux'ta apt deposunu eklediysen `sudo apt update && sudo apt upgrade` yeter.
 
 </details>
 
@@ -310,7 +314,7 @@ flowchart LR
 
 ## Katkı ve geri bildirim
 
-Hata bulursan ya da bir isteğin varsa [konu aç](https://github.com/uzaylikafasi/akis-music/issues). Telefon modelini, Akış sürümünü ve ne yaptığında olduğunu yaz. **Ayarlar › Hakkında › Hata günlüğünü kaydet** ile oluşan dosyayı eklersen sebebi bulmak kolaylaşır; dosyaya göz atmadan herkese açık paylaşma.
+Hata bulursan ya da bir isteğin varsa [konu aç](https://github.com/uzaylikafasi/akis-music/issues). Telefon modelini, Akış sürümünü ve ne yaptığında olduğunu yaz. Uygulamanın içinden **Ayarlar › Hakkında › Fikir / hata bildir** ile de yazabilirsin. **Hata günlüğünü kaydet** ile oluşan dosyayı eklersen sebebi bulmak kolaylaşır; dosyaya göz atmadan herkese açık paylaşma.
 
 Sürümlerde nelerin değiştiği [CHANGELOG](CHANGELOG.md) dosyasında ve [sürüm sayfalarında](https://github.com/uzaylikafasi/akis-music/releases).
 
